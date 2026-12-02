@@ -3,7 +3,7 @@
 <!-- ========================================================================= -->
 <!-- 01 // MASTER HERO TERMINAL HUD                                           -->
 <!-- ========================================================================= -->
-<a href="https://saptarshisadhu.co.in/">
+<a href="https://saptarshisadhu.in/">
   <img src="assets/hero.svg" alt="Saptarshi Sadhu — Research & Systems Terminal" width="100%" />
 </a>
 
@@ -11,7 +11,7 @@
 
 <!-- IDENTITY & VERIFICATION BADGES ROW -->
 <p align="center">
-  <a href="https://saptarshisadhu.co.in/"><img src="https://img.shields.io/badge/Website-saptarshisadhu.co.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Website" /></a>
+  <a href="https://saptarshisadhu.in/"><img src="https://img.shields.io/badge/Website-saptarshisadhu.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/saptarshi-sadhu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/SAPTARSHI-coder"><img src="https://img.shields.io/badge/GitHub-SAPTARSHI--coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://committers.top/india_private"><img src="https://user-badge.committers.top/india_private/SAPTARSHI-coder.svg" alt="Rank #1 Contributor in India" /></a>
@@ -70,7 +70,7 @@
 <code><b>&gt; ACADEMIC :</b></code> <code>3rd Year B.Tech CSE (AI/ML) · Adamas University</code><br/>
 <code><b>&gt; RESEARCH :</b></code> <code>ACM India Summer School '26 · IISc Bengaluru</code><br/>
 <code><b>&gt; RANKING  :</b></code> <a href="https://committers.top/india_private"><img src="https://img.shields.io/badge/committers.top-%231_Top_Contributor_in_India-FFD700?style=flat-square&logo=git&logoColor=black" alt="Rank #1 Contributor in India" /></a><br/>
-<code><b>&gt; VELOCITY :</b></code> <code>44,078+ Merged PRs (51,055 Total) · 103,042+ Commits · 99,000+ Contributions</code>
+<code><b>&gt; VELOCITY :</b></code> <code>43,900+ Merged PRs (51,055 Total) · 103,042+ Commits · 99,000+ Contributions</code>
 </p>
 </td>
 </tr>
@@ -233,7 +233,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 <table width="100%">
 <tr>
 <td width="33%" align="center" bgcolor="#090D16">
-  <h3 style="color:#00E5FF; margin:4px;">44,078+</h3>
+  <h3 style="color:#00E5FF; margin:4px;">43,900+</h3>
   <code>MERGED PULL REQUESTS</code><br/>
   <small>51,055 total PRs · #89,485 max seq</small>
 </td>
@@ -243,7 +243,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
   <small>51,905 meaningful · 49,984 merges</small>
 </td>
 <td width="33%" align="center" bgcolor="#090D16">
-  <h3 style="color:#F59E0B; margin:4px;">855+</h3>
+  <h3 style="color:#F59E0B; margin:4px;">980+</h3>
   <code>CONTRIBUTORS ON WALL</code><br/>
   <small>977 Git authors · 1,126 forks</small>
 </td>
@@ -258,7 +258,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 > * 🔒 **Repository Status:** Temporarily private while core refactors and engine enhancements are integrated.
 > * 🛠️ **Contribution Activity:** External PR contributions paused during maintenance.
 > * 🧬 **Complete Git Provenance Preserved:** Full 6-month continuous development record (103,042+ commits) intact.
-> * 👥 **Contributor Recognition:** All 855+ community contributors who submitted code, opened issues, and participated via GSSoC remain permanently recorded in the project's history.
+> * 👥 **Contributor Recognition:** All 980+ community contributors who submitted code, opened issues, and participated via GSSoC remain permanently recorded in the project's history.
 > 
 > Below are the verified ground-truth snapshots captured directly prior to the private maintenance transition:
 
@@ -342,7 +342,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 * **Problem:** Portfolios force a tradeoff between visually heavy 3D experiences and lightweight, fast-loading pages for recruiters.
 * **Engineering:** Framework-less dual-mode gateway featuring an interactive 3D workstation rendered with Google's `<model-viewer>`, orbital physics with dust trails, and an ultra-fast static editorial branch.
 * **Stack:** Pure Vanilla JavaScript · HTML5 · CSS3 · WebGL · Zero Bundlers
-* **Links:** [Live Portfolio](https://saptarshisadhu.co.in) · [Source Code](https://github.com/SAPTARSHI-coder/Portfolio)
+* **Links:** [Live Portfolio](https://saptarshisadhu.in) · [Source Code](https://github.com/SAPTARSHI-coder/Portfolio)
 
 </td>
 </tr>
@@ -360,7 +360,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 * **Problem:** Fragile weather frontends break when third-party upstream providers hit unexpected rate limits or HTTP 429 timeouts.
 * **Architecture:** SkyGlass multi-source weather intelligence engine fusing real-time telemetry from multiple weather APIs into a unified dashboard, featuring automatic failover cascade, RainViewer radar caching, and real-time AQI analytics.
 * **Stack:** Python · FastAPI · JavaScript (ES6+) · REST APIs · Glassmorphism UI
-* **Links:** [Live Engine](https://saptarshisadhu.co.in) · [Source Code](https://github.com/SAPTARSHI-coder/Weather-App)
+* **Links:** [Live Engine](https://saptarshisadhu.in) · [Source Code](https://github.com/SAPTARSHI-coder/Weather-App)
 
 </td>
 <td width="50%" valign="top" bgcolor="#090D16">
@@ -376,7 +376,7 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 * **Problem:** Conventional web storytelling lacks interactive engagement, spatial immersion, and creative asset tools for users.
 * **Architecture:** Cinematic scrollytelling web experience and GTA-inspired heist mission creator powered by `@unlayer/react-image-editor`, HTML5 Canvas API, dynamic audio synthesis with Web Audio API, and custom mission card creation.
 * **Stack:** React · TypeScript · Vite · Tailwind CSS · Canvas API · Web Audio API · Unlayer Editor
-* **Links:** [Live Experience](https://gta-bharat-odyssey.vercel.app) · [Source Code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey)
+* **Links:** [Live Experience](https://gta-bharat-odyssey.coldempire.de) · [Source Code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey)
 
 </td>
 </tr>
@@ -417,6 +417,19 @@ The next frontier of machine intelligence is moving models off remote cloud rack
 </table>
 
 ---
+
+
+<!-- COLDEMPIRE-LIVE-FLEET -->
+### 🌐 ColdEmpire Live App Fleet (`*.coldempire.de`) & Research Portfolio
+
+| Category | Flagship Live Links |
+| :--- | :--- |
+| **3D & Classic Portfolios** | [`saptarshisadhu.in`](https://saptarshisadhu.in) (3D Three.js Archive) · [`saptarshisadhu.co.in`](https://saptarshisadhu.co.in) (Classic) · [Research Archive](https://saptarshisadhu.in/research.html) · [Visual Diary Gallery](https://saptarshisadhu.in/gallery.html) |
+| **Institutional & SaaS** | [`aicte-eee-vaani.coldempire.de`](https://aicte-eee-vaani.coldempire.de) · [`dineflow-os.coldempire.de`](https://dineflow-os.coldempire.de) · [`bhoj-adda.coldempire.de`](https://bhoj-adda.coldempire.de) |
+| **AI & Civic Apps** | [`votewise-ai.coldempire.de`](https://votewise-ai.coldempire.de) · [`weather-app.coldempire.de`](https://weather-app.coldempire.de) · [LASA Clinical NLP](https://ai-based-detection-of-confusable-drug.onrender.com/) · [CivicIssue Dashboard](https://civicissue-dashboard.onrender.com) |
+| **Interactive Web & Games** | [`gta-bharat-odyssey.coldempire.de`](https://gta-bharat-odyssey.coldempire.de) · [`coin-toss.coldempire.de`](https://coin-toss.coldempire.de) · [`crocfact.coldempire.de`](https://crocfact.coldempire.de) · [`css-flag.coldempire.de`](https://css-flag.coldempire.de) · [`tindog-landing-page.coldempire.de`](https://tindog-landing-page.coldempire.de) · [`motivation-meme-page.coldempire.de`](https://motivation-meme-page.coldempire.de) · [`break-the-bank.coldempire.de`](https://break-the-bank.coldempire.de) |
+| **5 Sole-Authored Research Manuscripts** | **2 Under External Peer Review · 3 Active in Editorial Review** (`721,193` 15-min CAAQMS records, 13 stations, `SEED=42`) · Live Research Square Preprints: [`rs-11793475`](https://doi.org/10.21203/rs.3.rs-11793475/v1) · [`rs-11793536`](https://doi.org/10.21203/rs.3.rs-11793536/v1) · [`rs-11793630`](https://doi.org/10.21203/rs.3.rs-11793630/v1) · [`rs-11793674`](https://doi.org/10.21203/rs.3.rs-11793674/v1) |
+
 
 ## 07 // AI SYSTEMS: RETRIEVAL & WORKFLOW AUTOMATION
 
@@ -597,7 +610,7 @@ Benchmarking parameter-quantized local LLMs via **Ollama** for zero-cloud depend
 | `CR-02` | 🔬 **Research** | **IISc Bengaluru Trajectory** | Selected for ACM India Summer School (Edge AI & Robotics) at IISc Bengaluru |
 | `CR-03` | 🌫️ **Research** | **Air Quality ML Modeling** | Spatio-temporal VOC/O₃/NOx predictive analysis with Sentinel-5P satellite rasters & CPCB sensors |
 | `CR-04` | 🚀 **Open Source** | **#1 Top Contributor in India** | Ranked **#1 in India** (97,960 commits) on [committers.top/india_private](https://committers.top/india_private); previously #2 on public index prior to EaseMotion-css maintenance window |
-| `CR-05` | 📦 **Open Source** | **EaseMotion CSS Maintainer** | 44,078 PRs merged (51,055 total), 103,042+ commits, 1,126 forks, 855+ contributors, GSSoC maintainer lead |
+| `CR-05` | 📦 **Open Source** | **EaseMotion CSS Maintainer** | 44,078 PRs merged (51,055 total), 103,042+ commits, 1,126 forks, 980+ contributors, GSSoC maintainer lead |
 | `CR-06` | 🌐 **Ambassador** | **Google Gemini Student Ambassador** | Selected Google Gemini Student Ambassador (2026) |
 | `CR-07` | ⚔️ **Competitive** | **Clash of Coders 2.0 Finalist** | Finalist in collegiate algorithmic and systems competition |
 | `CR-08` | 💻 **Competitive** | **Coding Premier League** | 4th Place in regional competitive programming championship |
@@ -613,8 +626,8 @@ Benchmarking parameter-quantized local LLMs via **Ollama** for zero-cloud depend
 <tr>
 <td align="center" bgcolor="#090D16">
 
-<a href="https://saptarshisadhu.co.in/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-saptarshisadhu.co.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" />
+<a href="https://saptarshisadhu.in/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-saptarshisadhu.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/saptarshi-sadhu/">

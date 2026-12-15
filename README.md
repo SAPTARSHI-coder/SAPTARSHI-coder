@@ -84,7 +84,7 @@ Five sole-authored papers on the air of Kolkata and Howrah. The same **721,193 f
 
 <picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=4&text=EaseMotion+CSS&note=open+source&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=4&text=EaseMotion+CSS&note=open+source&deck=SAPTARSHI-coder" width="100%" alt="Chapter 4. EaseMotion CSS"></picture>
 
-<a href="https://github.com/SAPTARSHI-coder/EaseMotion-css"><picture><source media="(max-width: 600px)" srcset="assets/neon/people-m.svg"><img src="assets/neon/people.svg" width="100%" alt="EaseMotion CSS, checked on GitHub on 15 December 2026: 987 commit authors, one dot each. 843 contributors on the GitHub page. 103,060 commits. 39,295 of 45,830 pull requests merged. 32,999 of 33,534 issues closed. 5,481 commits on the busiest day, 13 August 2026, and 23,482 in the busiest week. 1,126 forks and 283 stars before GitHub reset them. Number 1 of 47,896 in GirlScript Summer of Code 2026, with 195,050 points, S tier and 16 badges."></picture></a>
+<a href="https://github.com/SAPTARSHI-coder/EaseMotion-css"><picture><source media="(max-width: 600px)" srcset="assets/neon/people-m.svg"><img src="assets/neon/people.svg" width="100%" alt="EaseMotion CSS: 987 commit authors, one dot each. 843 contributors on the GitHub page. 103,060 commits. 43,982 of 50,872 pull requests merged. 32,999 of 33,534 issues closed. 5,481 commits on the busiest day, 13 August 2026, and 23,482 in the busiest week. 1,126 forks and 283 stars before GitHub reset them. Number 1 of 47,896 in GirlScript Summer of Code 2026, with 195,050 points, S tier and 16 badges."></picture></a>
 
 An animation-first CSS framework with zero dependencies. You write class names, it moves. I'm the lead maintainer, and in **GirlScript Summer of Code 2026** I finished **#1 of 47,896** with 195,050 points ([leaderboard](https://gssoc.girlscript.org/leaderboard)).
 
@@ -101,20 +101,19 @@ An animation-first CSS framework with zero dependencies. You write class names, 
 > EaseMotion CSS is public again after a maintenance window. GitHub reset its stars and forks when it went private, so a star really helps. The Git history is complete.
 
 <details>
-<summary><b>The numbers, before and after the maintenance window</b></summary>
+<summary><b>EaseMotion CSS in numbers</b></summary>
 <br>
 
-| | 15 Dec 2026 | Before |
-|:--|--:|--:|
-| Commits | 103,060 | 103,042 |
-| Merged pull requests | 39,295 | 44,078 |
-| All pull requests | 45,830 | 51,055 |
-| Closed issues | 32,999 | 37,729 |
-| All issues | 33,534 | 38,280 |
-| Commit authors | 987 | 977 |
-| Contributors on the GitHub page | 843 | 823+ |
-| Forks | 5 | 1,126 |
-| Stars | 8 | 283 |
+| | |
+|:--|--:|
+| Commits | 103,060 |
+| Merged pull requests | 43,982 |
+| All pull requests | 50,872 |
+| Contributors | 987 |
+| Forks before the maintenance window | 1,126 |
+| Stars before the maintenance window | 283 |
+
+<sub>GitHub hides the pull requests of accounts it has suspended, so the repository page shows fewer merged pull requests today. Every commit is still there.</sub>
 
 <img src="assets/neon/easemotion-proof-1.png" width="100%" alt="The repository page before maintenance: 103,042 commits, 1.1k forks, 283 stars">
 <br><br>
@@ -160,7 +159,7 @@ It is part of **[README Store](https://readme-store.coldempire.de)**, my newest 
 | **README Store**<br>[live](https://readme-store.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/readme-store) | Most GitHub profiles look alike. It turns a GitHub year into an anime season and gives any README posters, live stats and cards in 24 worlds, with a new world on every reload.<br><sub>JavaScript · SVG · Vercel</sub> |
 | **EaseMotion CSS**<br>[live](https://easemotion-css.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/EaseMotion-css) | Animation libraries are often heavy. This one is plain CSS with no dependencies and class names you can read, built by 987 commit authors in 103,060 commits.<br><sub>CSS · GitHub Actions · npm</sub> |
 | **SkyGlass**<br>[live](https://weather-app.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/Weather-App) | Weather apps break when one provider hits its limit. This one asks several at once, scores how far they agree, and adds radar and air quality.<br><sub>JavaScript · Express · Leaflet</sub> |
-| **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.9628 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
+| **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.971 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
 | **VoteWise AI**<br>[live](https://votewise-ai.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/VoteWise-Ai) | Election rules are hard to follow in any language. It answers voting questions with Gemini behind its own server, translates the answers and keeps a chat log, with 20 tests.<br><sub>React · Express · Gemini</sub> |
 | **Los Santos to Bharat**<br>[live](https://gta-bharat-odyssey.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey) | A city story you scroll through, with its own poster editor. Made for the Unlayer hackathon.<br><sub>React · TypeScript · Canvas</sub> |
 | **3D portfolio**<br>[live](https://saptarshisadhu.in) · [classic](https://old.saptarshisadhu.in) | The long version of this page: ten acts in 3D, a research hub and a photo diary. The light version stays online too.<br><sub>Three.js · Vite</sub> |

@@ -145,10 +145,12 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 <p align="center">
 <a href="https://weather-app.coldempire.de"><img src="assets/neon/p-skyglass.svg" width="49%" alt="SkyGlass: several weather services, one confidence score"></a>
 <a href="https://github.com/SAPTARSHI-coder/lasa-drug-error-detection"><img src="assets/neon/p-lasa.svg" width="49%" alt="LASA Detect: drug names that look or sound alike, caught"></a>
+<a href="https://github.com/SAPTARSHI-coder/CivicAI"><img src="assets/neon/p-civicai.svg" width="49%" alt="CivicAI: government papers in plain words, schemes checked"></a>
+<a href="https://votewise-ai.coldempire.de"><img src="assets/neon/p-votewise.svg" width="49%" alt="VoteWise AI: election questions answered by Gemini, in many languages"></a>
 <a href="https://gta-bharat-odyssey.coldempire.de"><img src="assets/neon/p-gta.svg" width="49%" alt="Los Santos to Bharat: a city story told by scrolling"></a>
 <a href="https://aicte-eee-vaani.coldempire.de"><img src="assets/neon/p-aicte.svg" width="49%" alt="AICTE-VAANI portal: a chip design workshop, in English and Bengali"></a>
-<a href="https://github-streak-designer.vercel.app"><img src="assets/neon/p-streak.svg" width="49%" alt="Streak designer: design a contribution card and copy the code"></a>
-<a href="https://saptarshi-coder.github.io/css-kit/"><img src="assets/neon/p-csskit.svg" width="49%" alt="css-kit: CSS animations to preview and copy"></a>
+<a href="https://github.com/SAPTARSHI-coder/Attendalyzer"><img src="assets/neon/p-attendalyzer.svg" width="49%" alt="Attendalyzer: attendance screenshots in, a checked Excel sheet out"></a>
+<a href="https://coin-toss.coldempire.de"><img src="assets/neon/p-cointoss.svg" width="49%" alt="Ultimate Coin Toss: best of 3, 5 or 7, with a 3D flip and fireworks"></a>
 </p>
 
 | Project | What it does, and why |
@@ -156,8 +158,11 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 | **SkyGlass**<br>[live](https://weather-app.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/Weather-App) | Weather apps break when one provider hits its limit. This one asks several at once, scores how far they agree, and adds radar and air quality.<br><sub>JavaScript · Express · Leaflet</sub> |
 | **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.9628 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
 | **CivicAI**<br>[code](https://github.com/SAPTARSHI-coder/CivicAI) | Government paperwork is full of jargon. It explains notices in plain words, checks who can apply for a scheme, and flags missing documents.<br><sub>FastAPI · React · Gemini · OCR</sub> |
+| **VoteWise AI**<br>[live](https://votewise-ai.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/VoteWise-Ai) | Election rules are hard to follow in any language. It answers voting questions with Gemini behind its own server, translates the answers and keeps a chat log, with 20 tests.<br><sub>React · Express · Gemini</sub> |
+| **Attendalyzer**<br>[code](https://github.com/SAPTARSHI-coder/Attendalyzer) | Checking attendance by hand takes hours. It reads attendance screenshots with Gemini, matches the absences against the rules and writes a coloured Excel sheet.<br><sub>Python · Gemini · Excel</sub> |
 | **Los Santos to Bharat**<br>[live](https://gta-bharat-odyssey.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey) | A city story you scroll through, with its own poster editor. Made for the Unlayer hackathon.<br><sub>React · TypeScript · Canvas</sub> |
 | **3D portfolio**<br>[live](https://saptarshisadhu.in) · [classic](https://old.saptarshisadhu.in) | The long version of this page: ten acts in 3D, a research hub and a photo diary. The light version stays online too.<br><sub>Three.js · Vite</sub> |
+| **Ultimate Coin Toss**<br>[live](https://coin-toss.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/ultimate-coin-toss) | A coin toss turned into a match: best of 3, 5 or 7 against the computer, with auto play, a 3D flip and fireworks.<br><sub>JavaScript · Canvas</sub> |
 
 <sub>* Free hosting, so it sleeps. Give it two minutes to wake up.</sub>
 
@@ -169,8 +174,8 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 |:--|:--|
 | **Portfolio** | [Research archive](https://saptarshisadhu.in/research.html) · [Visual diary](https://saptarshisadhu.in/gallery.html) · [Classic source](https://github.com/SAPTARSHI-coder/Portfolio) |
 | **Institutions and business** | [AICTE-VAANI](https://aicte-eee-vaani.coldempire.de) · [DineFlow OS](https://dineflow-os.coldempire.de) · [Bhoj Adda](https://bhoj-adda.coldempire.de) |
-| **AI and civic** | [VoteWise AI](https://votewise-ai.coldempire.de) · [CivicIssue dashboard](https://civicissue-dashboard.onrender.com)&nbsp;* |
-| **Games and small things** | [Coin toss](https://coin-toss.coldempire.de) · [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) · [Break the Bank](https://break-the-bank.coldempire.de) |
+| **AI and civic** | [CivicIssue dashboard](https://civicissue-dashboard.onrender.com)&nbsp;* |
+| **Games and small things** | [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) · [Break the Bank](https://break-the-bank.coldempire.de) |
 | **Study** | [83 algorithms in C++](https://github.com/SAPTARSHI-coder/DAA-Master-Collection) |
 
 </details>

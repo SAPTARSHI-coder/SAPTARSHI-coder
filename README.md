@@ -95,7 +95,7 @@ An animation-first CSS framework with zero dependencies. You write class names, 
 
 <picture><source media="(max-width: 600px)" srcset="assets/neon/flow-ecosystem-m.svg"><img src="assets/neon/flow-ecosystem.svg" width="100%" alt="How a pull request moves through EaseMotion CSS: it arrives, passes automated checks, gets a review and ships."></picture>
 
-**[Repository](https://github.com/SAPTARSHI-coder/EaseMotion-css)** · [Docs](https://saptarshi-coder.github.io/EaseMotion-css/) · [Demo](https://saptarshi-coder.github.io/EaseMotion-css/demo.html) · [npm](https://www.npmjs.com/package/easemotion-css)
+**[Live site](https://easemotion-css.coldempire.de)** · [Repository](https://github.com/SAPTARSHI-coder/EaseMotion-css) · [Docs](https://saptarshi-coder.github.io/EaseMotion-css/) · [Demo](https://saptarshi-coder.github.io/EaseMotion-css/demo.html) · [npm](https://www.npmjs.com/package/easemotion-css)
 
 > [!NOTE]
 > EaseMotion CSS is public again after a maintenance window. GitHub reset its stars and forks when it went private, so a star really helps. The Git history is complete.
@@ -132,7 +132,9 @@ An animation-first CSS framework with zero dependencies. You write class names, 
 
 That's my GitHub year as an anime. **[Play yours](https://readme-store.coldempire.de/season)**: type a username, watch seven scenes, and see which of 14 heroes you were.
 
-It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)**, my newest project: 24 anime and series worlds for a GitHub README, with posters, live stats, cards and a small ghost who eats your commits. This page is made with it. Free, MIT, no login.
+It is part of **[README Store](https://readme-store.coldempire.de)**, my newest project: 24 anime and series worlds for a GitHub README, with posters, live stats, cards and a small ghost who eats your commits. This page is made with it. Free, MIT, no login.
+
+**[Open README Store](https://readme-store.coldempire.de)** · [Studio](https://readme-store.coldempire.de/studio) · [Code](https://github.com/SAPTARSHI-coder/readme-store)
 
 <a href="https://readme-store.coldempire.de"><img src="https://readme-store.coldempire.de/pet.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=room" width="100%" alt="Blip the ghost, who lives on my commits"></a>
 
@@ -143,6 +145,8 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 <picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=6&text=Things+you+can+open&note=systems&crop=540&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=6&text=Things+you+can+open&note=systems&deck=SAPTARSHI-coder" width="100%" alt="Chapter 6. Things you can open"></picture>
 
 <p align="center">
+<a href="https://readme-store.coldempire.de"><img src="assets/neon/p-readmestore.svg" width="49%" alt="README Store: your GitHub year as an anime, and 24 worlds for your README"></a>
+<a href="https://easemotion-css.coldempire.de"><img src="assets/neon/p-easemotion.svg" width="49%" alt="EaseMotion CSS: animation-first CSS, with human-readable class names"></a>
 <a href="https://weather-app.coldempire.de"><img src="assets/neon/p-skyglass.svg" width="49%" alt="SkyGlass: several weather services, one confidence score"></a>
 <a href="https://github.com/SAPTARSHI-coder/lasa-drug-error-detection"><img src="assets/neon/p-lasa.svg" width="49%" alt="LASA Detect: drug names that look or sound alike, caught"></a>
 <a href="https://github.com/SAPTARSHI-coder/CivicAI"><img src="assets/neon/p-civicai.svg" width="49%" alt="CivicAI: government papers in plain words, schemes checked"></a>
@@ -155,6 +159,8 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 
 | Project | What it does, and why |
 |:--|:--|
+| **README Store**<br>[live](https://readme-store.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/readme-store) | Most GitHub profiles look alike. It turns a GitHub year into an anime season and gives any README posters, live stats and cards in 24 worlds, with a new world on every reload.<br><sub>JavaScript · SVG · Vercel</sub> |
+| **EaseMotion CSS**<br>[live](https://easemotion-css.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/EaseMotion-css) | Animation libraries are often heavy. This one is plain CSS with no dependencies and class names you can read, built by 987 commit authors in 103,060 commits.<br><sub>CSS · GitHub Actions · npm</sub> |
 | **SkyGlass**<br>[live](https://weather-app.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/Weather-App) | Weather apps break when one provider hits its limit. This one asks several at once, scores how far they agree, and adds radar and air quality.<br><sub>JavaScript · Express · Leaflet</sub> |
 | **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.9628 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
 | **CivicAI**<br>[code](https://github.com/SAPTARSHI-coder/CivicAI) | Government paperwork is full of jargon. It explains notices in plain words, checks who can apply for a scheme, and flags missing documents.<br><sub>FastAPI · React · Gemini · OCR</sub> |
@@ -173,9 +179,9 @@ It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)*
 | Kind | Links |
 |:--|:--|
 | **Portfolio** | [Research archive](https://saptarshisadhu.in/research.html) · [Visual diary](https://saptarshisadhu.in/gallery.html) · [Classic source](https://github.com/SAPTARSHI-coder/Portfolio) |
-| **Institutions and business** | [AICTE-VAANI](https://aicte-eee-vaani.coldempire.de) · [DineFlow OS](https://dineflow-os.coldempire.de) · [Bhoj Adda](https://bhoj-adda.coldempire.de) |
+| **Institutions and business** | [AICTE-VAANI](https://aicte-eee-vaani.coldempire.de) · [DineFlow OS](https://dineflow-os.coldempire.de) |
 | **AI and civic** | [CivicIssue dashboard](https://civicissue-dashboard.onrender.com)&nbsp;* |
-| **Games and small things** | [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) · [Break the Bank](https://break-the-bank.coldempire.de) |
+| **Games and small things** | [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) |
 | **Study** | [83 algorithms in C++](https://github.com/SAPTARSHI-coder/DAA-Master-Collection) |
 
 </details>

@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=1&text=Who+I+am&note=whoami&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=1&text=Who+I+am&note=whoami&deck=SAPTARSHI-coder" width="100%" alt="Chapter 1. Who I am"></picture>
 
-<img src="https://readme-store.coldempire.de/dialogue.svg?style=novel&world=shuffle&theme=shuffle&name=Saptarshi&text=Hi,+I%27m+Saptarshi.+Research+intern+at+IISc+by+day,+open+source+maintainer+by+night.+Pick+any+chapter+below.&deck=SAPTARSHI-coder" width="100%" alt="Saptarshi says: Hi, I'm Saptarshi. Research intern at IISc by day, open source maintainer by night. Pick any chapter below.">
+<img src="https://readme-store.coldempire.de/dialogue.svg?style=novel&world=shuffle&theme=shuffle&name=Saptarshi&text=Hi,+I%27m+Saptarshi.+Research+intern+at+IISc+by+day,+open+source+maintainer+by+night.+Pick+any+chapter+below.&v=2&deck=SAPTARSHI-coder" width="100%" alt="Saptarshi says: Hi, I'm Saptarshi. Research intern at IISc by day, open source maintainer by night. Pick any chapter below.">
 
 <a href="https://saptarshisadhu.in"><picture><source media="(max-width: 600px)" srcset="assets/neon/whoami-m.svg"><img src="assets/neon/whoami.svg" width="100%" alt="A terminal window with a portrait made of ones and zeros. Saptarshi Sadhu, AI and ML researcher, research intern at IISc Bengaluru. B.Tech CSE (AI and ML) 2028 at Adamas University, CGPA 9.24. Five sole-authored papers. Lead maintainer of EaseMotion CSS. #1 of 47,896 in GSSoC 2026."></picture></a>
 
@@ -241,7 +241,7 @@ When a language model is involved, I want it to look things up before it speaks.
 
 <picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=The+whole+year&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=The+whole+year&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="The whole year"></picture>
 
-<img src="https://readme-store.coldempire.de/city.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="My contribution year as a 3D city">
+<img src="https://readme-store.coldempire.de/city.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&v=2" width="100%" alt="My contribution year as a 3D city">
 
 <img src="https://readme-store.coldempire.de/calendar.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=muncher" width="100%" alt="My contribution year, eaten by a muncher">
 

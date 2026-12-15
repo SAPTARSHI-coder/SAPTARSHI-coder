@@ -327,7 +327,7 @@ When a language model is involved, I want it to look things up before it speaks.
 </p>
 
 <p align="center">
-<a href="https://www.hackerrank.com/profile/saptarshisadhuo1"><img src="https://readme-store.coldempire.de/hackerrank.svg?user=saptarshisadhuo1&style=hexes&theme=shuffle&deck=SAPTARSHI-coder" width="80%" alt="My HackerRank badges and their stars"></a>
+<a href="https://www.hackerrank.com/profile/saptarshisadhu"><img src="https://readme-store.coldempire.de/hackerrank.svg?user=saptarshisadhu&style=hexes&theme=shuffle&deck=SAPTARSHI-coder" width="80%" alt="My HackerRank badges and their stars"></a>
 </p>
 
 All AWS badges are on [Credly](https://www.credly.com/users/saptarshi-sadhu).

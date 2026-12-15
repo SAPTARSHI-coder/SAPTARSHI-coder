@@ -3,6 +3,7 @@
 <p align="center">
 <a href="https://saptarshisadhu.in"><img src="https://readme-store.coldempire.de/social.svg?name=website&text=saptarshisadhu.in&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Website: saptarshisadhu.in"></a>
 <a href="https://www.linkedin.com/in/saptarshi-sadhu/"><img src="https://readme-store.coldempire.de/social.svg?name=linkedin&text=LinkedIn&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="LinkedIn"></a>
+<a href="https://x.com/saptarshi_sadhu"><img src="https://readme-store.coldempire.de/social.svg?name=x&text=X&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="X"></a>
 <a href="https://scholar.google.com/citations?user=CnV674wAAAAJ"><img src="https://readme-store.coldempire.de/social.svg?name=scholar&text=Scholar&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Google Scholar"></a>
 <a href="https://orcid.org/0009-0009-7505-1973"><img src="https://readme-store.coldempire.de/social.svg?name=orcid&text=ORCID&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="ORCID"></a>
 <a href="mailto:saptarshisadhuofficial@gmail.com"><img src="https://readme-store.coldempire.de/social.svg?name=email&text=Email&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Email"></a>
@@ -49,7 +50,7 @@ The camera never sends video. A small device at the roadside finds the vehicles,
 
 <picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=3&text=Five+papers,+one+city%E2%80%99s+air&note=research&crop=540&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=3&text=Five+papers,+one+city%E2%80%99s+air&note=research&deck=SAPTARSHI-coder" width="100%" alt="Chapter 3. Five papers, one city’s air"></picture>
 
-Five sole-authored papers on the air of Kolkata and Howrah. The same **721,193 fifteen-minute readings** from **13 stations**, and five different questions.
+Five sole-authored papers on the air of Kolkata and Howrah. The same **721,193 fifteen-minute readings** from **13 stations**, and five different questions. [All five, with figures](https://saptarshisadhu.in/research).
 
 | Paper | The question |
 |:--|:--|
@@ -162,6 +163,7 @@ It is part of **[README Store](https://readme-store.coldempire.de)**, my newest 
 | **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.971 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
 | **VoteWise AI**<br>[live](https://votewise-ai.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/VoteWise-Ai) | Election rules are hard to follow in any language. It answers voting questions with Gemini behind its own server, translates the answers and keeps a chat log, with 20 tests.<br><sub>React · Express · Gemini</sub> |
 | **Los Santos to Bharat**<br>[live](https://gta-bharat-odyssey.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey) | A city story you scroll through, with its own poster editor. Made for the Unlayer hackathon.<br><sub>React · TypeScript · Canvas</sub> |
+| **AICTE-VAANI portal**<br>[live](https://aicte-eee-vaani.coldempire.de) | A national workshop on chip design needed one official home. This is a site in English and Bengali, with the programme, registration and notices, used by the university.<br><sub>Next.js · TypeScript</sub> |
 | **3D portfolio**<br>[live](https://saptarshisadhu.in) · [classic](https://old.saptarshisadhu.in) | The long version of this page: ten acts in 3D, a research hub and a photo diary. The light version stays online too.<br><sub>Three.js · Vite</sub> |
 | **Ultimate Coin Toss**<br>[live](https://coin-toss.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/ultimate-coin-toss) | A coin toss turned into a match: best of 3, 5 or 7 against the computer, with auto play, a 3D flip and fireworks.<br><sub>JavaScript · Canvas</sub> |
 
@@ -174,7 +176,7 @@ It is part of **[README Store](https://readme-store.coldempire.de)**, my newest 
 | Kind | Links |
 |:--|:--|
 | **Portfolio** | [Research archive](https://saptarshisadhu.in/research.html) · [Visual diary](https://saptarshisadhu.in/gallery.html) · [Classic source](https://github.com/SAPTARSHI-coder/Portfolio) |
-| **Institutions and business** | [AICTE-VAANI](https://aicte-eee-vaani.coldempire.de) · [DineFlow OS](https://dineflow-os.coldempire.de) |
+| **Business** | [DineFlow OS](https://dineflow-os.coldempire.de) |
 | **AI and civic** | [CivicIssue dashboard](https://civicissue-dashboard.onrender.com)&nbsp;* |
 | **Games and small things** | [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) |
 | **Study** | [83 algorithms in C++](https://github.com/SAPTARSHI-coder/DAA-Master-Collection) |

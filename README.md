@@ -1,672 +1,339 @@
-<div align="center">
+<a href="https://saptarshisadhu.in"><img src="https://readme-store.coldempire.de/poster.svg?style=shuffle&text=Saptarshi+Sadhu&sub=AI+%26+ML+researcher.+I+build+systems.&deck=SAPTARSHI-coder" width="100%" alt="Saptarshi Sadhu. AI and ML researcher. I build systems."></a>
 
-<!-- ========================================================================= -->
-<!-- 01 // MASTER HERO TERMINAL HUD                                           -->
-<!-- ========================================================================= -->
-<a href="https://saptarshisadhu.in/">
-  <img src="assets/hero.svg" alt="Saptarshi Sadhu — Research & Systems Terminal" width="100%" />
-</a>
-
-<br/><br/>
-
-<!-- IDENTITY & VERIFICATION BADGES ROW -->
 <p align="center">
-  <a href="https://saptarshisadhu.in/"><img src="https://img.shields.io/badge/Website-saptarshisadhu.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/saptarshi-sadhu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SAPTARSHI-coder"><img src="https://img.shields.io/badge/GitHub-SAPTARSHI--coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://committers.top/india_private"><img src="https://user-badge.committers.top/india_private/SAPTARSHI-coder.svg" alt="Rank #1 Contributor in India" /></a>
-  <a href="https://orcid.org/0009-0009-7505-1973"><img src="https://img.shields.io/badge/ORCID-0009--0009--7505--1973-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://www.hackerrank.com/profile/saptarshi_coder"><img src="https://img.shields.io/badge/HackerRank-4%E2%98%85_C_%C2%B7_3%E2%98%85_C%2B%2B-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="https://buymeacoffee.com/saptarshisadhu"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
+<a href="https://saptarshisadhu.in"><img src="https://readme-store.coldempire.de/social.svg?name=website&text=saptarshisadhu.in&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Website: saptarshisadhu.in"></a>
+<a href="https://www.linkedin.com/in/saptarshi-sadhu/"><img src="https://readme-store.coldempire.de/social.svg?name=linkedin&text=LinkedIn&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?user=CnV674wAAAAJ"><img src="https://readme-store.coldempire.de/social.svg?name=scholar&text=Scholar&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Google Scholar"></a>
+<a href="https://orcid.org/0009-0009-7505-1973"><img src="https://readme-store.coldempire.de/social.svg?name=orcid&text=ORCID&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="ORCID"></a>
+<a href="mailto:saptarshisadhuofficial@gmail.com"><img src="https://readme-store.coldempire.de/social.svg?name=email&text=Email&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Email"></a>
+<a href="https://buymeacoffee.com/saptarshisadhu"><img src="https://readme-store.coldempire.de/social.svg?name=coffee&text=Coffee&style=quiet&theme=shuffle&deck=SAPTARSHI-coder" height="36" alt="Buy me a coffee"></a>
 </p>
 
-<!-- ========================================================================= -->
-<!-- TERMINAL QUICK NAVIGATION HUD                                             -->
-<!-- ========================================================================= -->
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#090D16">
-<code><b>&gt; TTY_NAV:</b></code> 
-<a href="#01--system-identity--biometric-scan"><code>[01 WHOAMI]</code></a> · 
-<a href="#02--systems-architecture-blueprint"><code>[02 ARCHITECTURE]</code></a> · 
-<a href="#03--research-notebook-environmental-intelligence--geoai"><code>[03 RESEARCH]</code></a> · 
-<a href="#04--physical-systems--edge-ai-trajectory"><code>[04 EDGE AI]</code></a> · 
-<a href="#05--open-source-ecosystem-easemotion-css"><code>[05 OPEN SOURCE]</code></a> · 
-<a href="#06--production-systems--architectures"><code>[06 SYSTEMS]</code></a> · 
-<a href="#07--ai-systems-retrieval--workflow-automation"><code>[07 RAG / n8n]</code></a> · 
-<a href="#08--technical-inventory--skill-matrix"><code>[08 TOOLCHAIN]</code></a> · 
-<a href="#09--github-telemetry--velocity-dashboard"><code>[09 TELEMETRY]</code></a> · 
-<a href="#10--system-credentials--verification-audit"><code>[10 CREDENTIALS]</code></a> · 
-<a href="#11--transmission-egress"><code>[11 TRANSMISSION]</code></a>
-</td>
-</tr>
-</table>
+<p align="center"><b>Jump to</b><br><a href="#me">Who I am</a> · <a href="#now">Now</a> · <a href="#research">Research</a> · <a href="#easemotion">EaseMotion CSS</a> · <a href="#store">README Store</a> · <a href="#systems">Systems</a> · <a href="#ai">AI</a> · <a href="#tools">Toolbox</a> · <a href="#live">Live</a> · <a href="#proof">Proof</a> · <a href="#hello">Hello</a></p>
 
-</div>
+<a id="me"></a>
 
----
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=1&text=Who+I+am&note=whoami&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=1&text=Who+I+am&note=whoami&deck=SAPTARSHI-coder" width="100%" alt="Chapter 1. Who I am"></picture>
 
-## 01 // SYSTEM IDENTITY & BIOMETRIC SCAN
+<img src="https://readme-store.coldempire.de/dialogue.svg?style=novel&world=shuffle&theme=shuffle&name=Saptarshi&text=Hi,+I%27m+Saptarshi.+Research+intern+at+IISc+by+day,+open+source+maintainer+by+night.+Pick+any+chapter+below.&deck=SAPTARSHI-coder" width="100%" alt="Saptarshi says: Hi, I'm Saptarshi. Research intern at IISc by day, open source maintainer by night. Pick any chapter below.">
 
-<div align="center">
+<a href="https://saptarshisadhu.in"><picture><source media="(max-width: 600px)" srcset="assets/neon/whoami-m.svg"><img src="assets/neon/whoami.svg" width="100%" alt="A terminal window with a portrait made of ones and zeros. Saptarshi Sadhu, AI and ML researcher, research intern at IISc Bengaluru. B.Tech CSE (AI and ML) 2028 at Adamas University, CGPA 9.24. Five sole-authored papers. Lead maintainer of EaseMotion CSS. #1 of 47,896 in GSSoC 2026."></picture></a>
 
-<!-- BIOMETRIC BINARY MATRIX PORTRAIT & TELEMETRY READOUT -->
-<table width="100%">
-<tr>
-<td align="center" width="45%" bgcolor="#090D16">
-  <img src="assets/binary-portrait.png" alt="Saptarshi Sadhu — Biometric Binary Matrix Portrait" width="100%" />
-  <br/>
-  <code><b>BIOMETRIC NODE // 0x4E9A</b></code><br/>
-  <small>105×105 Sampling Grid (11,025 Nodes of 0s and 1s)</small>
-</td>
-<td valign="middle" width="55%" bgcolor="#080E1A">
+> *I don't just study models in notebooks. I build at the application layer while going deeper into the systems beneath it, from satellite rasters and air chemistry to CSS frameworks and APIs.*
 
-<table width="100%">
-<tr>
-<td bgcolor="#0F172A">
-<p align="left">
-<code><b>&gt; NODE_ID:</b></code> <code>SAPTARSHI SADHU</code><br/>
-<code><b>&gt; STATUS :</b></code> <img src="https://img.shields.io/badge/STATUS-OPERATIONAL%20%5B200_OK%5D-10B981?style=flat-square" alt="Status" /><br/>
-<code><b>&gt; ACADEMIC :</b></code> <code>3rd Year B.Tech CSE (AI/ML) · Adamas University</code><br/>
-<code><b>&gt; RESEARCH :</b></code> <code>ACM India Summer School '26 · IISc Bengaluru</code><br/>
-<code><b>&gt; RANKING  :</b></code> <a href="https://committers.top/india_private"><img src="https://img.shields.io/badge/committers.top-%231_Top_Contributor_in_India-FFD700?style=flat-square&logo=git&logoColor=black" alt="Rank #1 Contributor in India" /></a><br/>
-<code><b>&gt; VELOCITY :</b></code> <code>43,900+ Merged PRs (51,055 Total) · 103,042+ Commits · 99,000+ Contributions</code>
-</p>
-</td>
-</tr>
-</table>
+<img src="https://readme-store.coldempire.de/manga.svg?style=strip&world=shuffle&theme=shuffle&a=Who+are+you%3F&b=Saptarshi+Sadhu.&c=I+build+systems,+from+air+sensors+to+anime+cards.&deck=SAPTARSHI-coder" width="100%" alt="A three-panel manga. Who are you? Saptarshi Sadhu. I build systems, from air sensors to anime cards.">
 
-<br/>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/map-m.svg"><img src="assets/neon/map.svg" width="100%" alt="It all connects. A graph with a portrait in the centre, linked to five papers, a research internship at IISc Bengaluru, EaseMotion CSS with one dot for each of its 987 commit authors, README Store and other systems, and certificates."></picture>
 
-> *"I don't just study models in notebooks. I build at the application layer while continuously going deeper into the systems beneath it — from satellite raster arrays and air quality chemical kinetics to zero-dependency CSS frameworks, and resilient distributed APIs."*
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-<br/>
+<a id="now"></a>
 
-<div align="left">
-<img src="https://img.shields.io/badge/Research-GeoAI_%26_Air_Quality-38BDF8?style=flat-square&logo=google-earth&logoColor=white" />
-<img src="https://img.shields.io/badge/Hardware-Edge_AI_%26_ROS_2-10B981?style=flat-square&logo=ros&logoColor=white" />
-<img src="https://img.shields.io/badge/FOSS-EaseMotion_CSS_Maintainer-F59E0B?style=flat-square&logo=npm&logoColor=white" />
-</div>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=2&text=Right+now,+at+IISc&note=until+April+2027&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=2&text=Right+now,+at+IISc&note=until+April+2027&deck=SAPTARSHI-coder" width="100%" alt="Chapter 2. Right now, at IISc"></picture>
 
-</td>
-</tr>
-</table>
+I'm a research intern at the **Indian Institute of Science, Bengaluru**, in the DESE / ZEN Lab, on site until April 2027. The main project: clear a traffic jam without pushing it to the next junction.
 
-<br/>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/city-m.svg"><img src="assets/neon/city.svg" width="100%" alt="Stop a jam from spreading. Each junction watches its own camera on a small device. When a queue builds, it sends one event upstream, not a video stream, and the junctions upstream hold traffic back."></picture>
 
-<!-- FASTFETCH TERMINAL WINDOW (macOS/Linux Title Bar + Specs + ANSI Color Palette) -->
-<img src="assets/fastfetch.svg" alt="Saptarshi Sadhu — Fastfetch System Telemetry" width="100%" />
+The camera never sends video. A small device at the roadside finds the vehicles, keeps a little graph of the junction, and speaks up only when something matters.
 
-</div>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/now-m.svg"><img src="assets/neon/now.svg" width="100%" alt="Traffic cameras that send events, not video. 1: see the junction. 2: detect and track vehicles on the device. 3: keep a small graph of the junction. 4: send one event upstream when a queue grows."></picture>
 
----
+- **Also at the lab:** a pipeline that turns piles of documents into knowledge graphs, on local LLMs.
+- **Before this:** selected for the **ACM India Summer School 2026** on Edge AI and Robotics at IISc.
+- **Shortlisted** by QuanRobotics, with an evaluation on ROS 2, robot perception and simulation.
 
-## 02 // SYSTEMS ARCHITECTURE BLUEPRINT
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-<div align="center">
-  <p align="left">
-    The multi-tier technical architecture connecting remote sensing research, physical silicon, open-source orchestration, and production software engineering:
-  </p>
-  <img src="assets/architecture.svg" alt="Saptarshi Sadhu — 4-Pillar Systems Architecture Blueprint" width="100%" />
-</div>
+<a id="research"></a>
 
----
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=3&text=Five+papers,+one+city%E2%80%99s+air&note=research&crop=540&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=3&text=Five+papers,+one+city%E2%80%99s+air&note=research&deck=SAPTARSHI-coder" width="100%" alt="Chapter 3. Five papers, one city’s air"></picture>
 
-## 03 // RESEARCH NOTEBOOK: ENVIRONMENTAL INTELLIGENCE & GeoAI
+Five sole-authored papers on the air of Kolkata and Howrah. The same **721,193 fifteen-minute readings** from **13 stations**, and five different questions.
 
-Investigating the non-linear dynamics of metropolitan air pollution by coupling multi-source Earth Observation satellite rasters, CPCB ground-station monitors, and applied machine learning models.
+| Paper | The question |
+|:--|:--|
+| <img src="assets/neon/lamp-review.svg" width="11" alt="In peer review">&nbsp;**Climatology**<br>[code](https://github.com/SAPTARSHI-coder/kolkata-howrah-caaqms-climatology) | How does pollution move through the year, and across the Hooghly? |
+| <img src="assets/neon/lamp-review.svg" width="11" alt="In peer review">&nbsp;**Satellites and PM<sub>2.5</sub>**<br>[preprint](https://doi.org/10.21203/rs.3.rs-11793536/v1) · [code](https://github.com/SAPTARSHI-coder/kolkata-howrah-satellite-built-environment) | How much does ordinary cross-validation flatter a land-use model? |
+| <img src="assets/neon/lamp-review.svg" width="11" alt="In peer review">&nbsp;**BTEX and cancer risk**<br>[preprint](https://doi.org/10.21203/rs.3.rs-11793630/v1) · [code](https://github.com/SAPTARSHI-coder/kolkata-howrah-btex-cpf-risk) | Where do benzene and its relatives come from, and how much risk do they carry? |
+| <img src="assets/neon/lamp-editor.svg" width="11" alt="With the editor">&nbsp;**Ozone**<br>[preprint](https://doi.org/10.21203/rs.3.rs-11793475/v1) · [code](https://github.com/SAPTARSHI-coder/kolkata-howrah-ozone-photochemistry) | When does ozone spike, and does last year's model still work this year? |
+| <img src="assets/neon/lamp-editor.svg" width="11" alt="With the editor">&nbsp;**Network gaps**<br>[preprint](https://doi.org/10.21203/rs.3.rs-11793674/v1) | Where does the monitoring network have holes? |
 
-<div align="center">
-  <img src="assets/research_pipeline.svg" alt="Environmental ML & Remote Sensing Pipeline" width="100%" />
-</div>
+<sub><img src="assets/neon/lamp-review.svg" width="11" alt="In peer review"> in peer review &nbsp; <img src="assets/neon/lamp-editor.svg" width="11" alt="With the editor"> with the editor</sub>
 
-<br/>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/flow-research-m.svg"><img src="assets/neon/flow-research.svg" width="100%" alt="How a paper is made: observe, geospatial processing, preprocessing, modelling, insight."></picture>
 
-<!-- ATMOSPHERIC CHEMISTRY & SATELLITE COVARIATES VISUAL CARDS -->
-<table width="100%">
-<tr>
-<td width="50%" valign="top" bgcolor="#090D16">
+<details>
+<summary><b>What goes into the models</b></summary>
+<br>
 
-#### 🧪 Atmospheric Chemistry & Pollutants
-* **VOC Precursors:**
-  <br/>
-  <img src="https://img.shields.io/badge/C%E2%82%86H%E2%82%86-Benzene-0284C7?style=flat-square" />
-  <img src="https://img.shields.io/badge/C%E2%82%87H%E2%82%88-Toluene-0284C7?style=flat-square" />
-  <img src="https://img.shields.io/badge/C%E2%82%88H%E2%82%81%E2%82%80-Ethylbenzene-0284C7?style=flat-square" />
-  <img src="https://img.shields.io/badge/C%E2%82%88H%E2%82%81%E2%82%80-o%2Fm%2Fp--Xylenes-0284C7?style=flat-square" />
-* **Photochemical Smog & Criteria Pollutants:**
-  <br/>
-  <img src="https://img.shields.io/badge/O%E2%82%83-Tropospheric_Ozone-EF4444?style=flat-square" />
-  <img src="https://img.shields.io/badge/NOx-NO_%2B_NO%E2%82%82-F59E0B?style=flat-square" />
-  <img src="https://img.shields.io/badge/NH%E2%82%83-Ammonia-10B981?style=flat-square" />
-  <img src="https://img.shields.io/badge/SO%E2%82%82-Sulfur_Dioxide-64748B?style=flat-square" />
-  <img src="https://img.shields.io/badge/CO-Carbon_Monoxide-475569?style=flat-square" />
-* **Particulate Matter:**
-  <br/>
-  <img src="https://img.shields.io/badge/PM%E2%82%82.%E2%82%85-Fine_Inhalable-9333EA?style=flat-square" />
-  <img src="https://img.shields.io/badge/PM%E2%82%81%E2%82%80-Coarse_Particulate-7C3AED?style=flat-square" />
+| Group | What |
+|:--|:--|
+| **VOCs** | Benzene, toluene, ethylbenzene, xylenes |
+| **Gases** | Ozone, NO and NO<sub>2</sub>, ammonia, sulfur dioxide, carbon monoxide |
+| **Particles** | PM<sub>2.5</sub> and PM<sub>10</sub> |
+| **Satellites** | Sentinel-5P (TROPOMI), Landsat 8 and 9, MODIS |
+| **Land and surface** | Surface temperature, vegetation (NDVI), built-up area (NDBI), elevation, heat flux |
+| **Method** | Earth Engine and QGIS, spatial cross-validation, ADASYN for rare events, one fixed seed |
 
-</td>
-<td width="50%" valign="top" bgcolor="#090D16">
+</details>
 
-#### 🛰️ Earth Observation & Spatial Predictors
-* **Satellite Instruments:**
-  <br/>
-  <img src="https://img.shields.io/badge/Sentinel--5P-TROPOMI_Sensor-00E5FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Landsat_8%2F9-OLI_%26_TIRS-38BDF8?style=flat-square" />
-  <img src="https://img.shields.io/badge/MODIS-Terra_%26_Aqua-0284C7?style=flat-square" />
-* **Geospatial Covariates & Surface Indexes:**
-  <br/>
-  <img src="https://img.shields.io/badge/LST-Land_Surface_Temp-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/NDVI-Vegetation_Index-22C55E?style=flat-square" />
-  <img src="https://img.shields.io/badge/NDBI-Built--Up_Index-A855F7?style=flat-square" />
-  <img src="https://img.shields.io/badge/DEM-Elevation_Model-64748B?style=flat-square" />
-  <img src="https://img.shields.io/badge/ATI_Flux-Sensible_Heat-EC4899?style=flat-square" />
-* **Spatial Cross-Validation & Imbalance:**
-  <br/>
-  <img src="https://img.shields.io/badge/ADASYN-Adaptive_Oversampling-10B981?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pipeline-GEE_%26_QGIS_Raster_Fusion-00E5FF?style=flat-square" />
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-</td>
-</tr>
-</table>
+<a id="easemotion"></a>
 
----
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=4&text=EaseMotion+CSS&note=open+source&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=4&text=EaseMotion+CSS&note=open+source&deck=SAPTARSHI-coder" width="100%" alt="Chapter 4. EaseMotion CSS"></picture>
 
-## 04 // PHYSICAL SYSTEMS & EDGE AI TRAJECTORY
+<a href="https://github.com/SAPTARSHI-coder/EaseMotion-css"><picture><source media="(max-width: 600px)" srcset="assets/neon/people-m.svg"><img src="assets/neon/people.svg" width="100%" alt="EaseMotion CSS, checked on GitHub on 15 December 2026: 987 commit authors, one dot each. 843 contributors on the GitHub page. 103,060 commits. 39,295 of 45,830 pull requests merged. 32,999 of 33,534 issues closed. 5,481 commits on the busiest day, 13 August 2026, and 23,482 in the busiest week. 1,126 forks and 283 stars before GitHub reset them. Number 1 of 47,896 in GirlScript Summer of Code 2026, with 195,050 points, S tier and 16 badges."></picture></a>
 
-The next frontier of machine intelligence is moving models off remote cloud racks and onto silicon that interacts directly with the physical world.
+An animation-first CSS framework with zero dependencies. You write class names, it moves. I'm the lead maintainer, and in **GirlScript Summer of Code 2026** I finished **#1 of 47,896** with 195,050 points ([leaderboard](https://gssoc.girlscript.org/leaderboard)).
 
-<div align="center">
-  <img src="assets/edge-ai.svg" alt="Physical Systems and Edge AI Architecture" width="100%" />
-</div>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/weeks-m.svg"><img src="assets/neon/weeks.svg" width="100%" alt="Commits to EaseMotion CSS per week. The busiest week had 23,482."></picture>
 
-<br/>
+- **At that speed, people are the hard part.** I reviewed proposals, untangled merge conflicts and helped first-time contributors land their first pull request.
+- **The checks had to keep up.** Formatting, minifying, validation and regression tests run on every pull request. I cut them from 3 minutes to under 25 seconds, and added a trap for spam.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top" bgcolor="#090D16">
+<picture><source media="(max-width: 600px)" srcset="assets/neon/flow-ecosystem-m.svg"><img src="assets/neon/flow-ecosystem.svg" width="100%" alt="How a pull request moves through EaseMotion CSS: it arrives, passes automated checks, gets a review and ships."></picture>
 
-#### 🦾 Edge Intelligence & Hardware Interfacing
-* **Sensory Telemetry Arrays:** Direct serial & $I^2C$ interfacing with multi-gas environmental sensors (VOC, NOx, laser PM optical counters) for real-time edge telemetry.
-* **Quantized Execution:** Model quantization (INT8/FP16) profiling for sub-15ms inference latency on low-power microcomputers and neural edge accelerators.
-* **Robotics Simulation:** ROS 2 (Robot Operating System) nodes, digital twins, and simulated sensor validation for autonomous mobile nodes.
-
-</td>
-<td width="50%" valign="top" bgcolor="#090D16">
-
-#### 🏛️ Research Lab & Institutional Direction
-* **ACM India Summer School 2026:** Selected for Edge AI & Robotics at the **Indian Institute of Science (IISc Bengaluru)**.
-* **IISc Research Focus:** Edge AI acceleration, embedded environmental telemetry, and hardware-in-the-loop validation.
-* **QuanRobotics Shortlist:** Technical evaluation in ROS 2 architecture, robot perception pipelines, and physical simulator benchmarks.
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 // OPEN-SOURCE ECOSYSTEM: EaseMotion CSS
-
-<div align="center">
-
-<a href="https://saptarshi-coder.github.io/EaseMotion-css/">
-  <img src="https://img.shields.io/badge/DOCS-EaseMotion--css-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" />
-</a>
-&nbsp;
-<a href="https://www.npmjs.com/package/easemotion-css">
-  <img src="https://img.shields.io/badge/NPM-easemotion--css-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://committers.top/india_private">
-  <img src="https://img.shields.io/badge/RANKING-%231_Top_Contributor_in_India-FFD700?style=for-the-badge&logo=git&logoColor=black" />
-</a>
-
-<br/><br/>
-
-<img src="assets/easemotion_ecosystem.svg" alt="EaseMotion Maintainer Ecosystem Lifecycle" width="100%" />
-
-</div>
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="33%" align="center" bgcolor="#090D16">
-  <h3 style="color:#00E5FF; margin:4px;">43,900+</h3>
-  <code>MERGED PULL REQUESTS</code><br/>
-  <small>51,055 total PRs · #89,485 max seq</small>
-</td>
-<td width="33%" align="center" bgcolor="#090D16">
-  <h3 style="color:#10B981; margin:4px;">103,042+</h3>
-  <code>COMMITS REACHED</code><br/>
-  <small>51,905 meaningful · 49,984 merges</small>
-</td>
-<td width="33%" align="center" bgcolor="#090D16">
-  <h3 style="color:#F59E0B; margin:4px;">980+</h3>
-  <code>CONTRIBUTORS ON WALL</code><br/>
-  <small>977 Git authors · 1,126 forks</small>
-</td>
-</tr>
-</table>
+**[Repository](https://github.com/SAPTARSHI-coder/EaseMotion-css)** · [Docs](https://saptarshi-coder.github.io/EaseMotion-css/) · [Demo](https://saptarshi-coder.github.io/EaseMotion-css/demo.html) · [npm](https://www.npmjs.com/package/easemotion-css)
 
 > [!NOTE]
-> ### 📢 EaseMotion.css — Temporary Maintenance & Architectural Upgrade Phase
-> **Target Repository**: `SAPTARSHI-coder/EaseMotion-css`  
-> EaseMotion.css is temporarily in **private mode** as part of a scheduled core architectural maintenance process and version upgrade.
-> 
-> * 🔒 **Repository Status:** Temporarily private while core refactors and engine enhancements are integrated.
-> * 🛠️ **Contribution Activity:** External PR contributions paused during maintenance.
-> * 🧬 **Complete Git Provenance Preserved:** Full 6-month continuous development record (103,042+ commits) intact.
-> * 👥 **Contributor Recognition:** All 980+ community contributors who submitted code, opened issues, and participated via GSSoC remain permanently recorded in the project's history.
-> 
-> Below are the verified ground-truth snapshots captured directly prior to the private maintenance transition:
+> EaseMotion CSS is public again after a maintenance window. GitHub reset its stars and forks when it went private, so a star really helps. The Git history is complete.
 
-<div align="center">
-  <a href="assets/easemotion-proof-1.png" target="_blank">
-    <img src="assets/easemotion-proof-1.png" alt="EaseMotion CSS Ground Truth Snapshot — 103,042 Commits, 1.1k Forks, 283 Stars, Merged PR #89485" width="100%" />
-  </a>
-  <p align="center">
-    <i><b>Figure 5.1:</b> EaseMotion-css verified repository header snapshot — 103,042 Commits, 1.1k Forks, 283 Stars, 537 open issues, and PR sequence up to #89,485.</i>
-  </p>
-  
-  <br/>
+<details>
+<summary><b>The numbers, before and after the maintenance window</b></summary>
+<br>
 
-  <a href="assets/easemotion-proof-2.png" target="_blank">
-    <img src="assets/easemotion-proof-2.png" alt="EaseMotion CSS Ground Truth Snapshot — 823+ Contributors & Repository File Tree" width="100%" />
-  </a>
-  <p align="center">
-    <i><b>Figure 5.2:</b> EaseMotion-css verified contributor wall & codebase tree — 823+ GitHub contributors, 500+ deployments, and multi-language codebase distribution.</i>
-  </p>
-</div>
+| | 15 Dec 2026 | Before |
+|:--|--:|--:|
+| Commits | 103,060 | 103,042 |
+| Merged pull requests | 39,295 | 44,078 |
+| All pull requests | 45,830 | 51,055 |
+| Closed issues | 32,999 | 37,729 |
+| All issues | 33,534 | 38,280 |
+| Commit authors | 987 | 977 |
+| Contributors on the GitHub page | 843 | 823+ |
+| Forks | 5 | 1,126 |
+| Stars | 8 | 283 |
 
-<br/>
+<img src="assets/neon/easemotion-proof-1.png" width="100%" alt="The repository page before maintenance: 103,042 commits, 1.1k forks, 283 stars">
+<br><br>
+<img src="assets/neon/easemotion-proof-2.png" width="100%" alt="The contributor wall before maintenance: more than 823 contributors">
 
-#### 📊 Verified Repository Telemetry & InfoBay Ground Truth Audit
+</details>
 
-| Telemetry Metric | Measured / Ground Truth Value | Verification Method & Source |
-| :--- | :--- | :--- |
-| **Total Git Commits** | **103,042+ commits** | Desktop UI & InfoBay Static Analysis (`EaseMotion-css_report.json`) |
-| **Merged Pull Requests** | **44,078 PRs** | GitHub Search API (`is:pr is:merged`) |
-| **Total PR Submissions** | **51,055 PRs** | GitHub Search API (`is:pr`) · Highest Sequence: **#89,485** |
-| **Closed Issues** | **37,729 issues** | GitHub Search API (`is:issue is:closed`) |
-| **Total Issues Opened** | **38,280 issues** | GitHub Search API (`is:issue`) |
-| **Repository Forks** | **1,126 forks** | GitHub Public Telemetry (`1.1k` in UI) |
-| **Repository Stars** | **283 stars** | GitHub Public Telemetry (`283` in UI) |
-| **Contributor Wall** | **855 accounts** | GraphQL cursor pagination of merged PR authors (823+ in UI) |
-| **Unique Git Authors** | **977 unique author emails** | Git commit graph (1,095 deduplicated identities across machines) |
-| **Peak Sprint Velocity** | **1,300+ commits / 24h** | High-throughput maintainer sprint review cycles |
-| **National Standing** | **Rank #1 Contributor in India (97,960 Commits)** | Verified on [committers.top/india_private](https://committers.top/india_private) (#1 all-time / private & total contributions; previously #2 on public index prior to EaseMotion-css maintenance mode) |
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-<br/>
+<a id="store"></a>
 
-* **Framework Design:** Zero-dependency, GPU-accelerated 60fps CSS animation utility library and accessible UI component architecture distributed globally on **[npm](https://www.npmjs.com/package/easemotion-css)**.
-* **Community Leadership:** Mentored contributor cohorts through **GirlScript Summer of Code (GSSoC)**, reviewing architectural proposals, resolving git conflicts, and enforcing codebase hygiene.
-* **Automated CI/CD Gates:** Multi-stage GitHub Actions workflows enforcing strict formatting, CSS minification, syntax validation, and automated regression testing before merging.
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=5&text=README+Store&note=open+source&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=5&text=README+Store&note=open+source&deck=SAPTARSHI-coder" width="100%" alt="Chapter 5. README Store"></picture>
 
----
+<a href="https://readme-store.coldempire.de/season?user=SAPTARSHI-coder&world=neoncity"><img src="https://readme-store.coldempire.de/season.svg?user=SAPTARSHI-coder&style=shuffle&deck=SAPTARSHI-coder" width="100%" alt="My GitHub year as an anime season"></a>
 
-## 06 // PRODUCTION SYSTEMS & ARCHITECTURES
+That's my GitHub year as an anime. **[Play yours](https://readme-store.coldempire.de/season)**: type a username, watch seven scenes, and see which of 14 heroes you were.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top" bgcolor="#090D16">
+It is part of **[README Store](https://github.com/SAPTARSHI-coder/readme-store)**, my newest project: 24 anime and series worlds for a GitHub README, with posters, live stats, cards and a small ghost who eats your commits. This page is made with it. Free, MIT, no login.
 
-### 01 // EaseMotion CSS
-<img src="https://img.shields.io/badge/STATUS-MAINTENANCE_%5BPRIVATE%5D-F59E0B?style=flat-square" />
-<img src="https://img.shields.io/badge/COMMITS-103%2C042%2B-00E5FF?style=flat-square" />
-<img src="https://img.shields.io/badge/MERGED_PRs-44%2C078-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/FORKS-1%2C126-38BDF8?style=flat-square" />
-<img src="https://img.shields.io/badge/STARS-283%E2%98%85-F59E0B?style=flat-square" />
+<a href="https://readme-store.coldempire.de"><img src="https://readme-store.coldempire.de/pet.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=room" width="100%" alt="Blip the ghost, who lives on my commits"></a>
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=css,js,npm,githubactions&theme=dark" height="26" />
-<br/>
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-* **Problem:** Heavy JavaScript animation packages introduce layout thrashing, performance bottlenecks, and bloated bundle sizes for modern web applications.
-* **Architecture:** Zero-dependency, GPU-accelerated 60fps CSS animation utility framework and accessible UI component architecture distributed globally on npm. Reached 103,042+ commits, 44,078 merged PRs (51,055 total), 1,126 forks, and 855 contributors. Currently undergoing scheduled architectural maintenance in private mode.
-* **Stack:** CSS3 · Vanilla JavaScript · PostCSS · npm · GitHub Actions CI/CD
-* **Links:** [npm Package](https://www.npmjs.com/package/easemotion-css) · [Live Documentation](https://saptarshi-coder.github.io/EaseMotion-css/) · [Interactive Demo](https://saptarshi-coder.github.io/EaseMotion-css/demo.html)
+<a id="systems"></a>
 
-</td>
-<td width="50%" valign="top" bgcolor="#090D16">
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=6&text=Things+you+can+open&note=systems&crop=540&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=6&text=Things+you+can+open&note=systems&deck=SAPTARSHI-coder" width="100%" alt="Chapter 6. Things you can open"></picture>
 
-### 02 // Portfolio
-<img src="https://img.shields.io/badge/STATUS-PRODUCTION-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/LIGHTHOUSE-100%2F100_STATIC-00E5FF?style=flat-square" />
+<p align="center">
+<a href="https://weather-app.coldempire.de"><img src="assets/neon/p-skyglass.svg" width="49%" alt="SkyGlass: several weather services, one confidence score"></a>
+<a href="https://github.com/SAPTARSHI-coder/lasa-drug-error-detection"><img src="assets/neon/p-lasa.svg" width="49%" alt="LASA Detect: drug names that look or sound alike, caught"></a>
+<a href="https://gta-bharat-odyssey.coldempire.de"><img src="assets/neon/p-gta.svg" width="49%" alt="Los Santos to Bharat: a city story told by scrolling"></a>
+<a href="https://aicte-eee-vaani.coldempire.de"><img src="assets/neon/p-aicte.svg" width="49%" alt="AICTE-VAANI portal: a chip design workshop, in English and Bengali"></a>
+<a href="https://github-streak-designer.vercel.app"><img src="assets/neon/p-streak.svg" width="49%" alt="Streak designer: design a contribution card and copy the code"></a>
+<a href="https://saptarshi-coder.github.io/css-kit/"><img src="assets/neon/p-csskit.svg" width="49%" alt="css-kit: CSS animations to preview and copy"></a>
+</p>
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=js,html,css,threejs&theme=dark" height="26" />
-<br/>
+| Project | What it does, and why |
+|:--|:--|
+| **SkyGlass**<br>[live](https://weather-app.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/Weather-App) | Weather apps break when one provider hits its limit. This one asks several at once, scores how far they agree, and adds radar and air quality.<br><sub>JavaScript · Express · Leaflet</sub> |
+| **LASA Detect**<br>[code](https://github.com/SAPTARSHI-coder/lasa-drug-error-detection) · [demo](https://ai-based-detection-of-confusable-drug.onrender.com/)&nbsp;* | Drug names that look or sound alike cause wrong prescriptions. It compares spelling, sound and patient context, and reaches 0.9628 AUC-ROC.<br><sub>Python · scikit-learn · FastAPI · Whisper</sub> |
+| **CivicAI**<br>[code](https://github.com/SAPTARSHI-coder/CivicAI) | Government paperwork is full of jargon. It explains notices in plain words, checks who can apply for a scheme, and flags missing documents.<br><sub>FastAPI · React · Gemini · OCR</sub> |
+| **Los Santos to Bharat**<br>[live](https://gta-bharat-odyssey.coldempire.de) · [code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey) | A city story you scroll through, with its own poster editor. Made for the Unlayer hackathon.<br><sub>React · TypeScript · Canvas</sub> |
+| **3D portfolio**<br>[live](https://saptarshisadhu.in) · [classic](https://old.saptarshisadhu.in) | The long version of this page: ten acts in 3D, a research hub and a photo diary. The light version stays online too.<br><sub>Three.js · Vite</sub> |
 
-* **Problem:** Portfolios force a tradeoff between visually heavy 3D experiences and lightweight, fast-loading pages for recruiters.
-* **Engineering:** Framework-less dual-mode gateway featuring an interactive 3D workstation rendered with Google's `<model-viewer>`, orbital physics with dust trails, and an ultra-fast static editorial branch.
-* **Stack:** Pure Vanilla JavaScript · HTML5 · CSS3 · WebGL · Zero Bundlers
-* **Links:** [Live Portfolio](https://saptarshisadhu.in) · [Source Code](https://github.com/SAPTARSHI-coder/Portfolio)
+<sub>* Free hosting, so it sleeps. Give it two minutes to wake up.</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" bgcolor="#090D16">
+<details>
+<summary><b>More live apps</b></summary>
+<br>
 
-### 03 // Weather-App
-<img src="https://img.shields.io/badge/STATUS-DEPLOYED_%2F_PRODUCTION-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/LATENCY-%3C100ms_FAILOVER-00E5FF?style=flat-square" />
+| Kind | Links |
+|:--|:--|
+| **Portfolio** | [Research archive](https://saptarshisadhu.in/research.html) · [Visual diary](https://saptarshisadhu.in/gallery.html) · [Classic source](https://github.com/SAPTARSHI-coder/Portfolio) |
+| **Institutions and business** | [AICTE-VAANI](https://aicte-eee-vaani.coldempire.de) · [DineFlow OS](https://dineflow-os.coldempire.de) · [Bhoj Adda](https://bhoj-adda.coldempire.de) |
+| **AI and civic** | [VoteWise AI](https://votewise-ai.coldempire.de) · [CivicIssue dashboard](https://civicissue-dashboard.onrender.com)&nbsp;* |
+| **Games and small things** | [Coin toss](https://coin-toss.coldempire.de) · [CrocFact](https://crocfact.coldempire.de) · [CSS flag](https://css-flag.coldempire.de) · [TinDog](https://tindog-landing-page.coldempire.de) · [Meme page](https://motivation-meme-page.coldempire.de) · [Break the Bank](https://break-the-bank.coldempire.de) |
+| **Study** | [83 algorithms in C++](https://github.com/SAPTARSHI-coder/DAA-Master-Collection) |
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=py,fastapi,js&theme=dark" height="26" />
-<br/>
+</details>
 
-* **Problem:** Fragile weather frontends break when third-party upstream providers hit unexpected rate limits or HTTP 429 timeouts.
-* **Architecture:** SkyGlass multi-source weather intelligence engine fusing real-time telemetry from multiple weather APIs into a unified dashboard, featuring automatic failover cascade, RainViewer radar caching, and real-time AQI analytics.
-* **Stack:** Python · FastAPI · JavaScript (ES6+) · REST APIs · Glassmorphism UI
-* **Links:** [Live Engine](https://saptarshisadhu.in) · [Source Code](https://github.com/SAPTARSHI-coder/Weather-App)
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-</td>
-<td width="50%" valign="top" bgcolor="#090D16">
+<a id="ai"></a>
 
-### 04 // GTA: Bharat Odyssey
-<img src="https://img.shields.io/badge/STATUS-LIVE_DEMO-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/HACKATHON-UNLAYER-EA4C89?style=flat-square" />
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=7&text=AI+that+leaves+the+cloud&note=edge+and+retrieval&crop=540&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=7&text=AI+that+leaves+the+cloud&note=edge+and+retrieval&deck=SAPTARSHI-coder" width="100%" alt="Chapter 7. AI that leaves the cloud"></picture>
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind&theme=dark" height="26" />
-<br/>
+The part of AI I like most is getting a model off a faraway server and onto something that touches the real world.
 
-* **Problem:** Conventional web storytelling lacks interactive engagement, spatial immersion, and creative asset tools for users.
-* **Architecture:** Cinematic scrollytelling web experience and GTA-inspired heist mission creator powered by `@unlayer/react-image-editor`, HTML5 Canvas API, dynamic audio synthesis with Web Audio API, and custom mission card creation.
-* **Stack:** React · TypeScript · Vite · Tailwind CSS · Canvas API · Web Audio API · Unlayer Editor
-* **Links:** [Live Experience](https://gta-bharat-odyssey.coldempire.de) · [Source Code](https://github.com/SAPTARSHI-coder/gta-bharat-odyssey)
+<picture><source media="(max-width: 600px)" srcset="assets/neon/flow-edge-m.svg"><img src="assets/neon/flow-edge.svg" width="100%" alt="Edge AI: train in the cloud, shrink for the device, read sensors, fuse them, act through ROS 2."></picture>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" bgcolor="#090D16">
+- **Sensors:** gas and particle sensors over serial and I²C, for VOCs, NOx and PM.
+- **Small models:** INT8 and FP16 versions, measured on low-power boards.
+- **Robots:** ROS 2 nodes, digital twins and simulated sensors.
 
-### 05 // CivicAI
-<img src="https://img.shields.io/badge/STATUS-BUILT-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/AI-GEMINI_POWERED-4285F4?style=flat-square&logo=google-gemini&logoColor=white" />
+When a language model is involved, I want it to look things up before it speaks.
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=py,fastapi&theme=dark" height="26" />
-<br/>
+<picture><source media="(max-width: 600px)" srcset="assets/neon/flow-rag-m.svg"><img src="assets/neon/flow-rag.svg" width="100%" alt="Retrieval workflow: a message arrives, n8n routes it, places are looked up in PostGIS, Gemini writes the answer, and strict JSON comes out."></picture>
 
-* **Problem:** Confusing administrative documents (notices, certificates, ration cards, land records) exclude citizens due to complex bureaucratic jargon and unclear eligibility rules.
-* **Architecture:** AI public service assistant that translates complex government paperwork into plain-language explanations, audits scheme eligibility, flags missing documents, and answers follow-up inquiries via voice or text.
-* **Stack:** Python · Google Gemini API · NLP · FastAPI · Document AI
-* **Links:** [Source Code](https://github.com/SAPTARSHI-coder/CivicAI)
+- **Workflows:** n8n pipelines with checked inputs, rate limits and clear states.
+- **Retrieval:** places and documents come from a database first. The model only explains them.
+- **Local first:** smaller models on **Ollama**, for work that should not leave the machine.
 
-</td>
-<td width="50%" valign="top" bgcolor="#090D16">
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-### 06 // LASA-Error-Prevention
-<img src="https://img.shields.io/badge/STATUS-OPEN_SOURCE-38BDF8?style=flat-square" />
-<img src="https://img.shields.io/badge/DOMAIN-CLINICAL_NLP-10B981?style=flat-square" />
+<a id="tools"></a>
 
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" height="26" />
-<br/>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=8&text=Toolbox&note=what+I+work+with&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=8&text=Toolbox&note=what+I+work+with&deck=SAPTARSHI-coder" width="100%" alt="Chapter 8. Toolbox"></picture>
 
-* **Problem:** Look-Alike Sound-Alike (LASA) pharmaceutical brand names cause hazardous dispensing mistakes and adverse drug events in clinical environments.
-* **Architecture:** AI classification pipeline detecting confusable drug names using orthographic similarity, phonetic hashing (Metaphone/Soundex), and clinical context validation to flag high-risk pairs.
-* **Stack:** Python · Scikit-Learn · NLP · Phonetic Algorithms · Pandas
-* **Links:** [Source Code](https://github.com/SAPTARSHI-coder/AI-Based-Detection-of-Confusable-Drug-Names-for-Sound-Alike-Sound-Alike-LASA-Error-Prevention)
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Most+used&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Most+used&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Most used"></picture>
 
-</td>
-</tr>
+<img src="https://readme-store.coldempire.de/icons.svg?i=python,pytorch,sklearn,fastapi,react,nextjs,ts,postgres,docker,aws,linux,git,c,cpp,java,javascript,html,css,tailwind,nodejs,express,mongodb,redis,supabase,githubactions,vercel&style=keyboard&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Most used, on a keyboard: Python, PyTorch, scikit-learn, FastAPI, React, Next.js, TypeScript, PostgreSQL, Docker, AWS, Linux, Git, C, C++, Java, JavaScript, HTML, CSS, Tailwind, Node.js, Express, MongoDB, Redis, Supabase, GitHub Actions, Vercel">
+
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Skill+groups&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Skill+groups&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Skill groups"></picture>
+
+<img src="https://readme-store.coldempire.de/toolkit.svg?list=AI+and+data:+python,+pytorch,+sklearn,+pandas;+Web:+react,+nextjs,+ts,+fastapi;+Cloud+and+data:+aws,+postgres,+docker,+redis;+Systems:+linux,+c,+cpp,+git&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Skill groups. AI and data: Python, PyTorch, scikit-learn, pandas. Web: React, Next.js, TypeScript, FastAPI. Cloud and data: AWS, PostgreSQL, Docker, Redis. Systems: Linux, C, C++, Git.">
+
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Everything+I+use&style=swoosh&theme=shuffle&crop=322&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Everything+I+use&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Everything I use"></picture>
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=c,cpp,cs,java,python,go,rust,kotlin,js,ts,dart&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="c, cpp, cs, java, python, go, rust, kotlin, js, ts, dart"></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=html,css,bootstrap,tailwind,react,nextjs,vite,jquery,threejs&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="html, css, bootstrap, tailwind, react, nextjs, vite, jquery, threejs"></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=nodejs,express,django,flask,fastapi,spring,firebase,supabase&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="nodejs, express, django, flask, fastapi, spring, firebase, supabase"></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=mongodb,mysql,postgres,sqlite&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="mongodb, mysql, postgres, sqlite"></td></tr>
+<tr><td><b>Cloud</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=aws,gcp,docker,kubernetes,cloudflare,vercel&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="aws, gcp, docker, kubernetes, cloudflare, vercel"></td></tr>
+<tr><td><b>AI and data</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=tensorflow,pytorch,sklearn,xgboost,pandas,anaconda,opencv,ollama,gemini,ros,matlab&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="tensorflow, pytorch, sklearn, xgboost, pandas, anaconda, opencv, ollama, gemini, ros, matlab"></td></tr>
+<tr><td><b>Maps and GIS</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=postgis,qgis,gee&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="postgis, qgis, gee"></td></tr>
+<tr><td><b>Systems</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=linux,ubuntu,debian,arch,windows&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="linux, ubuntu, debian, arch, windows"></td></tr>
+<tr><td><b>Games and design</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=unity,godot,figma&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="unity, godot, figma"></td></tr>
+<tr><td><b>Everyday tools</b></td><td><img src="https://readme-store.coldempire.de/icons.svg?i=git,github,gitlab,npm,gradle,cmake,bash,powershell,vscode,idea,pycharm,androidstudio,postman,notion,n8n,clion,visualstudio&style=table&size=46&perline=11&align=left&theme=shuffle&deck=SAPTARSHI-coder" alt="git, github, gitlab, npm, gradle, cmake, bash, powershell, vscode, idea, pycharm, androidstudio, postman, notion, n8n, clion, visualstudio"></td></tr>
 </table>
 
----
 
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-<!-- COLDEMPIRE-LIVE-FLEET -->
-### 🌐 ColdEmpire Live App Fleet (`*.coldempire.de`) & Research Portfolio
+<a id="live"></a>
 
-| Category | Flagship Live Links |
-| :--- | :--- |
-| **3D & Classic Portfolios** | [`saptarshisadhu.in`](https://saptarshisadhu.in) (3D Three.js Archive) · [`saptarshisadhu.co.in`](https://saptarshisadhu.co.in) (Classic) · [Research Archive](https://saptarshisadhu.in/research.html) · [Visual Diary Gallery](https://saptarshisadhu.in/gallery.html) |
-| **Institutional & SaaS** | [`aicte-eee-vaani.coldempire.de`](https://aicte-eee-vaani.coldempire.de) · [`dineflow-os.coldempire.de`](https://dineflow-os.coldempire.de) · [`bhoj-adda.coldempire.de`](https://bhoj-adda.coldempire.de) |
-| **AI & Civic Apps** | [`votewise-ai.coldempire.de`](https://votewise-ai.coldempire.de) · [`weather-app.coldempire.de`](https://weather-app.coldempire.de) · [LASA Clinical NLP](https://ai-based-detection-of-confusable-drug.onrender.com/) · [CivicIssue Dashboard](https://civicissue-dashboard.onrender.com) |
-| **Interactive Web & Games** | [`gta-bharat-odyssey.coldempire.de`](https://gta-bharat-odyssey.coldempire.de) · [`coin-toss.coldempire.de`](https://coin-toss.coldempire.de) · [`crocfact.coldempire.de`](https://crocfact.coldempire.de) · [`css-flag.coldempire.de`](https://css-flag.coldempire.de) · [`tindog-landing-page.coldempire.de`](https://tindog-landing-page.coldempire.de) · [`motivation-meme-page.coldempire.de`](https://motivation-meme-page.coldempire.de) · [`break-the-bank.coldempire.de`](https://break-the-bank.coldempire.de) |
-| **5 Sole-Authored Research Manuscripts** | **2 Under External Peer Review · 3 Active in Editorial Review** (`721,193` 15-min CAAQMS records, 13 stations, `SEED=42`) · Live Research Square Preprints: [`rs-11793475`](https://doi.org/10.21203/rs.3.rs-11793475/v1) · [`rs-11793536`](https://doi.org/10.21203/rs.3.rs-11793536/v1) · [`rs-11793630`](https://doi.org/10.21203/rs.3.rs-11793630/v1) · [`rs-11793674`](https://doi.org/10.21203/rs.3.rs-11793674/v1) |
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=9&text=Live+from+GitHub&note=updates+by+itself&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=9&text=Live+from+GitHub&note=updates+by+itself&deck=SAPTARSHI-coder" width="100%" alt="Chapter 9. Live from GitHub"></picture>
 
+<a href="https://readme-store.coldempire.de"><img src="https://readme-store.coldempire.de/saga.svg?user=SAPTARSHI-coder&style=shuffle&theme=shuffle&deck=SAPTARSHI-coder&show=contributions,commits,followers,repos" width="100%" alt="My streak and stats"></a>
 
-## 07 // AI SYSTEMS: RETRIEVAL & WORKFLOW AUTOMATION
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=This+month&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=This+month&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="This month"></picture>
 
-Moving past toy prompts: engineering deterministic workflow pipelines and automated semantic retrieval around stochastic foundation models.
+<img src="https://readme-store.coldempire.de/graph.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=candles" width="100%" alt="My contributions over the last month, as candles">
 
-<div align="center">
-  <img src="assets/rag-workflow.svg" alt="RAG and n8n Workflow Architecture" width="100%" />
-</div>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=The+whole+year&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=The+whole+year&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="The whole year"></picture>
 
-<br/>
+<img src="https://readme-store.coldempire.de/city.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="My contribution year as a 3D city">
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top" bgcolor="#090D16">
+<img src="https://readme-store.coldempire.de/calendar.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=muncher" width="100%" alt="My contribution year, eaten by a muncher">
 
-#### 🔄 n8n Orchestration Engine
-Building production-grade multi-step workflows. Automating data ingestion, JSON payload validation, rate-limited egress, and state machine routing without writing fragile glue code.
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Numbers+and+trophies&style=swoosh&theme=shuffle&crop=390&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Numbers+and+trophies&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Numbers and trophies"></picture>
 
-</td>
-<td width="33%" valign="top" bgcolor="#090D16">
-
-#### 🔍 Spatial & Semantic RAG
-Indexing structured domain datasets and geospatial coordinate arrays into vector stores for deterministic retrieval before prompting LLM reasoning layers.
-
-</td>
-<td width="33%" valign="top" bgcolor="#090D16">
-
-#### 🛡️ Local & Private Inference
-Benchmarking parameter-quantized local LLMs via **Ollama** for zero-cloud dependency, offline edge inference, and guaranteed data sovereignty.
-
-</td>
-</tr>
-</table>
-
----
-
-## 08 // TECHNICAL INVENTORY & SKILL MATRIX
-
-<p align="left">
-  <i>Curated skill matrix across systems programming, full-stack architectures, geospatial intelligence, and physical computing.</i>
-</p>
-
-<!-- 01. PROGRAMMING LANGUAGES -->
-### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,go,rust,kotlin,js,ts,dart&theme=dark" alt="Programming Languages" />
-</p>
-
-<!-- 02. FRONTEND DEVELOPMENT -->
-### 🎨 Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,vite,jquery,threejs&theme=dark" alt="Frontend Development" />
-</p>
-
-<!-- 03. BACKEND & FRAMEWORKS -->
-### ⚙️ Backend & Frameworks
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,spring,firebase,supabase&theme=dark" alt="Backend & Frameworks" />
-</p>
-
-<!-- 04. DATABASES -->
-### 🗄️ Databases & Storage
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" alt="Databases" />
-</p>
-
-<!-- 05. CLOUD & DEVOPS -->
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,cloudflare,vercel&theme=dark" alt="Cloud & DevOps" />
-</p>
-
-<!-- 06. OPERATING SYSTEMS -->
-### 🖥️ Operating Systems
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,windows&theme=dark" alt="Operating Systems" />
-</p>
-
-<!-- 07. AI, DATA SCIENCE & ROBOTICS -->
-### 🤖 AI, Data Science & Robotics
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,anaconda,opencv,ros,matlab&theme=dark" alt="AI, Data Science & Robotics" />
-</p>
-
-<!-- 08. GAME & CREATIVE -->
-### 🎮 Game & Creative Engine
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=unity,godot,figma&theme=dark" alt="Game & Creative" />
-</p>
-
-<!-- 09. TOOLS & IDES -->
-### 🧰 Developer Toolchain & IDEs
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,gradle,cmake,bash,powershell,vscode,visualstudio,idea,pycharm,clion,androidstudio,postman,notion&theme=dark&perline=8" alt="Tools & IDEs" />
-</p>
-
----
-
-## 09 // GITHUB TELEMETRY & VELOCITY DASHBOARD
-
-<div align="center">
-
-<!-- DAILY CONTRIBUTION ACTIVITY GRAPH (EACH DAY'S COMMIT COUNT) -->
-<h3 align="center">🔥 Daily Contribution Activity Timeline</h3>
 <p align="center">
-  <i>Continuous commit timeline tracking every single day's contribution frequency and sprint spikes.</i>
+<img src="https://readme-store.coldempire.de/tradingcard.svg?style=holo&world=shuffle&theme=shuffle&name=Saptarshi+Sadhu&role=AI+and+ML+researcher&line=I+build+systems.&user=SAPTARSHI-coder&deck=SAPTARSHI-coder" width="39%" alt="Saptarshi Sadhu as a trading card, with live GitHub numbers">
+<img src="https://readme-store.coldempire.de/stats.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=receipt" width="41%" alt="My GitHub numbers as a receipt">
 </p>
 
-<a href="https://github.com/SAPTARSHI-coder">
-  <img src="https://activity-graph.vercel.app/graph?username=SAPTARSHI-coder&theme=react-dark" alt="Saptarshi Sadhu's Daily Contribution Activity Graph" width="100%" />
-</a>
+<img src="https://readme-store.coldempire.de/trophies.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=coins" width="100%" alt="My GitHub trophies">
 
-<br/><br/>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=When+and+what&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=When+and+what&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="When and what"></picture>
 
-<!-- CYBER TERMINAL RUNTIME ANIMATION -->
 <p align="center">
-  <img src="assets/terminal-matrix.gif" alt="Cyberpunk Terminal Compilation Runtime" width="500" />
+<img src="https://readme-store.coldempire.de/clock.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=sky&tz=5.5" width="48%" alt="When in the day I commit">
+<img src="https://readme-store.coldempire.de/activity.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder" width="50%" alt="My recent GitHub activity">
 </p>
 
-<br/>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Languages+and+streak&style=swoosh&theme=shuffle&crop=390&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Languages+and+streak&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Languages and streak"></picture>
 
-<br/>
-
-<!-- LIVE GITHUB STATS & FIRE STREAK DECK -->
-<h3 align="center">⚡ Live Engineering Telemetry &amp; Streak Deck</h3>
 <p align="center">
-  <i>Dynamically generated live telemetry querying the GitHub API in real time.</i>
+<img src="https://readme-store.coldempire.de/languages.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=bar" width="49%" alt="My most used languages">
+<img src="https://readme-store.coldempire.de/streak.svg?user=SAPTARSHI-coder&theme=shuffle&deck=SAPTARSHI-coder&style=rings" width="49%" alt="My streak, longest run and total">
 </p>
 
-<table width="100%">
-<tr>
-<td align="center" width="50%" bgcolor="#090D16">
-  <a href="https://github.com/SAPTARSHI-coder">
-    <img src="https://github-readme-stats.vercel.app/api?username=SAPTARSHI-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Saptarshi's Live GitHub Stats" width="100%" />
-  </a>
-</td>
-<td align="center" width="50%" bgcolor="#090D16">
-  <a href="https://github.com/SAPTARSHI-coder">
-    <img src="https://streak-stats.demolab.com/?user=SAPTARSHI-coder&starting_year=2024&theme=dark&fire=FF3B30&ring=FF9500&currStreakNum=FFCC00&currStreakLabel=FF9500&sideNums=00E5FF&sideLabels=38BDF8&dates=64748B&background=090D16&border=1E293B" alt="GitHub Live Fire Streak Tracker" width="100%" />
-  </a>
-</td>
-</tr>
-</table>
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-<br/><br/>
+<a id="proof"></a>
 
-<!-- LIVE CODEBASE LANGUAGE DISTRIBUTION -->
-<h3 align="center">💻 Live Language &amp; Codebase Distribution</h3>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=10&text=Proof&note=certificates+and+prizes&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=10&text=Proof&note=certificates+and+prizes&deck=SAPTARSHI-coder" width="100%" alt="Chapter 10. Proof"></picture>
+
 <p align="center">
-  <i>Real-time automated language breakdown aggregated dynamically across all repositories.</i>
+<a href="https://www.credly.com/badges/205faf66-4fbe-4892-a1b5-3bfecc858902"><img src="assets/neon/c-clf.svg" width="49%" alt="AWS Certified Cloud Practitioner"></a>
+<a href="https://www.credly.com/badges/fd531869-f9cc-477e-95c7-0cfc8f9e52d1"><img src="assets/neon/c-aif.svg" width="49%" alt="AWS Certified AI Practitioner"></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=ea2bf73bfd867dc634e8963fff37ce028f6c5a7ffc0a5d601f0dfa317ebf766a"><img src="assets/neon/c-odb.svg" width="49%" alt="Oracle AI Database, Foundations"></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=da17beb086a10f4503d4d3ec03a53a8110cb1753d854a0e08b9042aa36c29355"><img src="assets/neon/c-oaa.svg" width="49%" alt="Oracle Agentic AI, Foundations"></a>
+<a href="https://nptel.ac.in/noc/E_Certificate/NPTEL26CS36S75870143204865333"><img src="assets/neon/c-java.svg" width="49%" alt="Programming in Java, NPTEL, IIT Kharagpur, 88% with silver"></a>
+<a href="https://ude.my/UC-f1fa00ad-ed09-4f8a-bb55-c5e5e2eb61ee"><img src="assets/neon/c-sql.svg" width="49%" alt="Complete SQL Bootcamp, Udemy"></a>
 </p>
 
-<a href="https://github.com/SAPTARSHI-coder">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAPTARSHI-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="65%" />
-</a>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Certificates&style=swoosh&theme=shuffle&crop=300&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Certificates&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Certificates"></picture>
 
-<br/><br/>
+| | Certificate | From | When | Details |
+|:--:|:--|:--|:--|:--|
+| ☁️ | **[Cloud Practitioner](https://www.credly.com/badges/205faf66-4fbe-4892-a1b5-3bfecc858902)** | AWS | Dec&nbsp;2026 | CLF-C02, scored 756 of 1,000 |
+| 🤖 | **[AI Practitioner](https://www.credly.com/badges/fd531869-f9cc-477e-95c7-0cfc8f9e52d1)** | AWS | Nov&nbsp;2026 | AIF-C01, scored 766 of 1,000 |
+| 🗄️ | **[AI Database, Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=ea2bf73bfd867dc634e8963fff37ce028f6c5a7ffc0a5d601f0dfa317ebf766a)** | Oracle | Nov&nbsp;2026 | Oracle Certified Foundations Associate |
+| 🧠 | **[Agentic AI, Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=da17beb086a10f4503d4d3ec03a53a8110cb1753d854a0e08b9042aa36c29355)** | Oracle | Aug&nbsp;2026 | Oracle Certified Foundations Associate |
+| ☕ | **[Programming in Java](https://nptel.ac.in/noc/E_Certificate/NPTEL26CS36S75870143204865333)** | NPTEL, IIT Kharagpur | Apr&nbsp;2026 | 88%, Elite and Silver |
+| 🧮 | **[The Complete SQL Bootcamp](https://ude.my/UC-f1fa00ad-ed09-4f8a-bb55-c5e5e2eb61ee)** | Udemy | Dec&nbsp;2026 | Certificate of completion |
 
-<!-- COMPETITIVE PROGRAMMING & ALGORITHM TELEMETRY (LEETCODE) -->
-<h3 align="center">⚔️ Algorithmic &amp; Systems Problem Solving</h3>
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Awards+and+roles&style=swoosh&theme=shuffle&crop=322&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Awards+and+roles&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Awards and roles"></picture>
+
+| | What | When | Details |
+|:--:|:--|:--|:--|
+| 🥇 | **#1 of 47,896**, GirlScript Summer of Code | 2026 | 195,050 points, S tier, 16 badges, on the [public leaderboard](https://gssoc.girlscript.org/leaderboard) |
+| 🔬 | **Research intern**, IISc Bengaluru | Oct&nbsp;2026&nbsp;to&nbsp;Apr&nbsp;2027 | DESE / ZEN Lab: traffic cameras that send events instead of video, and documents turned into knowledge graphs |
+| 🤖 | **ACM India Summer School**, Edge AI and Robotics | Jul&nbsp;2026 | Selected national participant, at IISc Bengaluru |
+| 🏁 | **Top 5**, Odoo × Adamas 24-hour hackathon | Aug&nbsp;2026 | Finalist team in a national software engineering hackathon |
+| ☁️ | **Top 7**, AWS College Showcase | Feb&nbsp;2026 | Among the top 7 university teams for cloud innovation |
+| 🎙️ | **Google Student Ambassador** | 2026 | Finished every milestone up to the final tier, and led AI workshops on campus |
+| 🧩 | **4th place**, Coding Premier League | Apr&nbsp;2026 | Algorithmic problem solving |
+| 🏙️ | **Urban Vision Hackathon** | 2025 | Certificate of achievement from the Ministry of Education and IISc Bengaluru |
+| ⚔️ | **Finalist**, Clash of Coders 2.0 | Mar&nbsp;2025 | Algorithms and software design |
+| 🧭 | **Team leader**, Smart India Hackathon | 2024&nbsp;to&nbsp;2026 | Architecture, prototypes and team coordination, three editions in a row |
+| 📣 | **Publicity Chair**, ACM Student Chapter | Now | Also Secretary of the IETE Student Chapter and class representative for CSE |
+| 🎓 | **CGPA 9.24 of 10**, B.Tech CSE (AI and ML) | After&nbsp;4&nbsp;semesters | Rank 4 of 644 in semester 2, Adamas University |
+
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Problem+solving,+live&style=swoosh&theme=shuffle&crop=407&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/heading.svg?text=Problem+solving,+live&style=swoosh&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Problem solving, live"></picture>
+
 <p align="center">
-  <i>Verified competitive programming telemetry dynamically synced live from LeetCode.</i>
+<a href="https://leetcode.com/u/SAPTARSHI-coder/"><img src="https://readme-store.coldempire.de/leetcode.svg?user=SAPTARSHI-coder&style=stones&theme=shuffle&deck=SAPTARSHI-coder" width="59%" alt="My LeetCode: problems solved, by level"></a>
+<a href="https://codeforces.com/profile/SAPTARSHI_SADHU"><img src="https://readme-store.coldempire.de/codeforces.svg?user=SAPTARSHI_SADHU&style=ladder&theme=shuffle&deck=SAPTARSHI-coder" width="39%" alt="My Codeforces rating, on the ladder of ranks"></a>
 </p>
 
-<a href="https://leetcode.com/u/SAPTARSHI-coder/">
-  <img src="https://leetcard.jacoblin.cool/SAPTARSHI-coder?theme=tokyonight&font=Fira%20Code" alt="LeetCode Telemetry" width="65%" />
-</a>
+<p align="center">
+<a href="https://www.hackerrank.com/profile/saptarshisadhuo1"><img src="https://readme-store.coldempire.de/hackerrank.svg?user=saptarshisadhuo1&style=hexes&theme=shuffle&deck=SAPTARSHI-coder" width="80%" alt="My HackerRank badges and their stars"></a>
+</p>
 
-</div>
+All AWS badges are on [Credly](https://www.credly.com/users/saptarshi-sadhu-coder).
 
----
+<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="">
 
-## 10 // SYSTEM CREDENTIALS & VERIFICATION AUDIT
+<a id="hello"></a>
 
-| ID | Domain | Credential / Benchmark | Verification Details |
-| :--- | :--- | :--- | :--- |
-| `CR-01` | 🏫 **Academic** | **ACM India Summer School 2026** | Selected for Edge AI & Robotics at Indian Institute of Science (IISc Bengaluru) |
-| `CR-02` | 🔬 **Research** | **IISc Bengaluru Trajectory** | Selected for ACM India Summer School (Edge AI & Robotics) at IISc Bengaluru |
-| `CR-03` | 🌫️ **Research** | **Air Quality ML Modeling** | Spatio-temporal VOC/O₃/NOx predictive analysis with Sentinel-5P satellite rasters & CPCB sensors |
-| `CR-04` | 🚀 **Open Source** | **#1 Top Contributor in India** | Ranked **#1 in India** (97,960 commits) on [committers.top/india_private](https://committers.top/india_private); previously #2 on public index prior to EaseMotion-css maintenance window |
-| `CR-05` | 📦 **Open Source** | **EaseMotion CSS Maintainer** | 44,078 PRs merged (51,055 total), 103,042+ commits, 1,126 forks, 980+ contributors, GSSoC maintainer lead |
-| `CR-06` | 🌐 **Ambassador** | **Google Gemini Student Ambassador** | Selected Google Gemini Student Ambassador (2026) |
-| `CR-07` | ⚔️ **Competitive** | **Clash of Coders 2.0 Finalist** | Finalist in collegiate algorithmic and systems competition |
-| `CR-08` | 💻 **Competitive** | **Coding Premier League** | 4th Place in regional competitive programming championship |
-| `CR-09` | 💡 **Competitive** | **HackerRank 4★ C · 3★ C++** | Verified problem solving rating in low-level memory and algorithmic data structures |
+<picture><source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=11&text=Say+hello&note=contact&crop=430&deck=SAPTARSHI-coder"><img src="https://readme-store.coldempire.de/chapter.svg?style=shuffle&n=11&text=Say+hello&note=contact&deck=SAPTARSHI-coder" width="100%" alt="Chapter 11. Say hello"></picture>
 
----
+<img src="https://readme-store.coldempire.de/neon.svg?text=say+hello&sub=edge+AI+%C2%B7+air+%C2%B7+open+source&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="A neon sign on a brick wall: say hello. Edge AI, air, open source.">
 
-## 11 // TRANSMISSION EGRESS
+I'm happy to talk about edge AI, air quality, open source, or anything on this page. **[Write me an email](mailto:saptarshisadhuofficial@gmail.com)** or find me on [LinkedIn](https://www.linkedin.com/in/saptarshi-sadhu/).
 
-<div align="center">
+<a href="https://saptarshisadhu.in"><img src="https://readme-store.coldempire.de/footer.svg?style=skyline&text=Thanks+for+reading+all+of+it&sub=saptarshisadhu.in&theme=shuffle&deck=SAPTARSHI-coder" width="100%" alt="Thanks for reading all of it. saptarshisadhu.in"></a>
 
-<table width="100%">
-<tr>
-<td align="center" bgcolor="#090D16">
-
-<a href="https://saptarshisadhu.in/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-saptarshisadhu.in-00E5FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/saptarshi-sadhu/">
-  <img src="https://img.shields.io/badge/LINKEDIN-saptarshi--sadhu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/SAPTARSHI-coder">
-  <img src="https://img.shields.io/badge/GITHUB-SAPTARSHI--coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.npmjs.com/package/easemotion-css">
-  <img src="https://img.shields.io/badge/NPM-easemotion--css-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:saptarshisadhuofficial@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-saptarshisadhuofficial-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-&nbsp;&nbsp;
-<a href="https://buymeacoffee.com/saptarshisadhu">
-  <img src="https://img.shields.io/badge/BUY_ME_A_COFFEE-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-</a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- TERMINAL FOOTER EXIT -->
-<img src="assets/terminal-footer.svg" alt="Terminal Footer — Session Completed" width="100%" />
-
-<br/><br/>
-
-<a href="https://github.com/SAPTARSHI-coder">
-  <img src="https://api.visitorbadge.io/api/visitors?path=SAPTARSHI-coder" alt="Visitor Counter" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/SAPTARSHI-coder">
-  <img src="https://komarev.com/ghpvc/?username=SAPTARSHI-coder&style=flat-square&color=00e5ff" alt="Profile Telemetry Views" />
-</a>
-
-</div>
+<p align="center"><img src="https://readme-store.coldempire.de/views.svg?key=SAPTARSHI-coder&base=1420&style=lcd&theme=shuffle&deck=SAPTARSHI-coder" alt="Profile visits"></p>
